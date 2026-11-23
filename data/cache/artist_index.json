@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-16T18:50:19.142245+00:00",
-  "archiveCount": 2199,
+  "generatedAt": "2026-11-23T18:53:16.557737+00:00",
+  "archiveCount": 2200,
   "artistCount": 4673,
-  "trackCount": 10807,
+  "trackCount": 10809,
   "artists": [
     {
       "id": "johnny hallyday",
@@ -5046,9 +5046,9 @@
           "credit": "Michael Jackson",
           "firstKey": "2006-12",
           "firstDate": "20/03/2006",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 27,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 28,
           "peak": 34,
           "peakKey": "2026-22",
           "peakDate": "25/05/2026"
@@ -5094,14 +5094,14 @@
         }
       ],
       "trackCount": 34,
-      "totalWeeks": 516,
+      "totalWeeks": 517,
       "bestPeak": 1,
       "firstYear": 1987,
       "lastYear": 2026,
       "firstKey": "1987-33",
       "firstDate": "16/08/1987",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "soprano",
@@ -5856,9 +5856,9 @@
           "credit": "Indochine",
           "firstKey": "2026-40",
           "firstDate": "28/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 6,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 7,
           "peak": 42,
           "peakKey": "2026-44",
           "peakDate": "26/10/2026"
@@ -5943,14 +5943,14 @@
         }
       ],
       "trackCount": 30,
-      "totalWeeks": 534,
+      "totalWeeks": 535,
       "bestPeak": 1,
       "firstYear": 1985,
       "lastYear": 2026,
       "firstKey": "1985-23",
       "firstDate": "09/06/1985",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "depeche mode",
@@ -6954,9 +6954,9 @@
           "credit": "Gims, Mauvais Djo",
           "firstKey": "2026-32",
           "firstDate": "03/08/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 16,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 17,
           "peak": 18,
           "peakKey": "2026-47",
           "peakDate": "16/11/2026"
@@ -7145,14 +7145,14 @@
         }
       ],
       "trackCount": 29,
-      "totalWeeks": 476,
+      "totalWeeks": 477,
       "bestPeak": 2,
       "firstYear": 2019,
       "lastYear": 2026,
       "firstKey": "2019-12",
       "firstDate": "18/03/2019",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "m pokora",
@@ -7372,9 +7372,9 @@
           "credit": "M. Pokora",
           "firstKey": "2026-44",
           "firstDate": "26/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 4,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 5,
           "peak": 24,
           "peakKey": "2026-47",
           "peakDate": "16/11/2026"
@@ -7537,14 +7537,14 @@
         }
       ],
       "trackCount": 29,
-      "totalWeeks": 422,
+      "totalWeeks": 423,
       "bestPeak": 1,
       "firstYear": 2005,
       "lastYear": 2026,
       "firstKey": "2005-15",
       "firstDate": "11/04/2005",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "u2",
@@ -13292,6 +13292,19 @@
           "peakDate": "25/01/2021"
         },
         {
+          "key": "la petasse|aya nakamura",
+          "title": "La petasse",
+          "credit": "Aya Nakamura",
+          "firstKey": "2026-37",
+          "firstDate": "07/09/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 11,
+          "peak": 38,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
+        },
+        {
           "key": "hype|aya nakamura",
           "title": "Hypé",
           "credit": "Aya Nakamura",
@@ -13303,19 +13316,6 @@
           "peak": 44,
           "peakKey": "2024-12",
           "peakDate": "18/03/2024"
-        },
-        {
-          "key": "la petasse|aya nakamura",
-          "title": "La petasse",
-          "credit": "Aya Nakamura",
-          "firstKey": "2026-37",
-          "firstDate": "07/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 10,
-          "peak": 44,
-          "peakKey": "2026-43",
-          "peakDate": "19/10/2026"
         },
         {
           "key": "bobo|aya nakamura",
@@ -13410,14 +13410,14 @@
         }
       ],
       "trackCount": 22,
-      "totalWeeks": 249,
+      "totalWeeks": 250,
       "bestPeak": 8,
       "firstYear": 2017,
       "lastYear": 2026,
       "firstKey": "2017-31",
       "firstDate": "31/07/2017",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "keen v",
@@ -14514,23 +14514,23 @@
           "credit": "Louane",
           "firstKey": "2026-44",
           "firstDate": "26/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 3,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 4,
           "peak": 56,
           "peakKey": "2026-44",
           "peakDate": "26/10/2026"
         }
       ],
       "trackCount": 20,
-      "totalWeeks": 403,
+      "totalWeeks": 404,
       "bestPeak": 1,
       "firstYear": 2015,
       "lastYear": 2026,
       "firstKey": "2015-03",
       "firstDate": "12/01/2015",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "pink",
@@ -19992,9 +19992,9 @@
           "credit": "Zazie",
           "firstKey": "2026-24",
           "firstDate": "08/06/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 24,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 25,
           "peak": 25,
           "peakKey": "2026-35",
           "peakDate": "24/08/2026"
@@ -20105,14 +20105,14 @@
         }
       ],
       "trackCount": 17,
-      "totalWeeks": 241,
+      "totalWeeks": 242,
       "bestPeak": 7,
       "firstYear": 1992,
       "lastYear": 2026,
       "firstKey": "1992-45",
       "firstDate": "08/11/1992",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "phil collins",
@@ -24300,6 +24300,203 @@
       "lastDate": "14/02/2022"
     },
     {
+      "id": "vianney",
+      "name": "Vianney",
+      "tracks": [
+        {
+          "key": "beau papa|vianney",
+          "title": "Beau-papa",
+          "credit": "Vianney",
+          "firstKey": "2020-36",
+          "firstDate": "31/08/2020",
+          "lastKey": "2021-17",
+          "lastDate": "26/04/2021",
+          "weeks": 35,
+          "peak": 1,
+          "peakKey": "2020-44",
+          "peakDate": "26/10/2020"
+        },
+        {
+          "key": "je m en vais|vianney",
+          "title": "Je m'en vais",
+          "credit": "Vianney",
+          "firstKey": "2016-44",
+          "firstDate": "31/10/2016",
+          "lastKey": "2017-25",
+          "lastDate": "19/06/2017",
+          "weeks": 35,
+          "peak": 1,
+          "peakKey": "2017-04",
+          "peakDate": "23/01/2017"
+        },
+        {
+          "key": "d or et d etain|vianney",
+          "title": "D'or et d'etain",
+          "credit": "Vianney",
+          "firstKey": "2026-36",
+          "firstDate": "31/08/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 13,
+          "peak": 3,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
+        },
+        {
+          "key": "moi aimer toi|vianney",
+          "title": "Moi aimer toi",
+          "credit": "Vianney",
+          "firstKey": "2017-12",
+          "firstDate": "20/03/2017",
+          "lastKey": "2017-39",
+          "lastDate": "25/09/2017",
+          "weeks": 27,
+          "peak": 4,
+          "peakKey": "2017-22",
+          "peakDate": "29/05/2017"
+        },
+        {
+          "key": "n attendons pas|vianney",
+          "title": "N'attendons pas",
+          "credit": "Vianney",
+          "firstKey": "2020-19",
+          "firstDate": "04/05/2020",
+          "lastKey": "2020-36",
+          "lastDate": "31/08/2020",
+          "weeks": 18,
+          "peak": 4,
+          "peakKey": "2020-24",
+          "peakDate": "08/06/2020"
+        },
+        {
+          "key": "dumbo|vianney",
+          "title": "Dumbo",
+          "credit": "Vianney",
+          "firstKey": "2017-32",
+          "firstDate": "07/08/2017",
+          "lastKey": "2018-13",
+          "lastDate": "26/03/2018",
+          "weeks": 32,
+          "peak": 5,
+          "peakKey": "2018-04",
+          "peakDate": "22/01/2018"
+        },
+        {
+          "key": "pour de vrai|vianney",
+          "title": "Pour de vrai",
+          "credit": "Vianney",
+          "firstKey": "2021-07",
+          "firstDate": "15/02/2021",
+          "lastKey": "2021-32",
+          "lastDate": "09/08/2021",
+          "weeks": 26,
+          "peak": 6,
+          "peakKey": "2021-18",
+          "peakDate": "03/05/2021"
+        },
+        {
+          "key": "nos lendemains|vianney",
+          "title": "Nos lendemains",
+          "credit": "Vianney",
+          "firstKey": "2021-45",
+          "firstDate": "08/11/2021",
+          "lastKey": "2022-07",
+          "lastDate": "14/02/2022",
+          "weeks": 16,
+          "peak": 12,
+          "peakKey": "2021-52",
+          "peakDate": "27/12/2021"
+        },
+        {
+          "key": "je suis fou|vianney",
+          "title": "Je suis fou",
+          "credit": "Vianney feat. Kendji Girac & Soprano",
+          "firstKey": "2023-49",
+          "firstDate": "04/12/2023",
+          "lastKey": "2024-18",
+          "lastDate": "29/04/2024",
+          "weeks": 23,
+          "peak": 13,
+          "peakKey": "2024-12",
+          "peakDate": "18/03/2024"
+        },
+        {
+          "key": "les imbeciles|vianney",
+          "title": "Les imbéciles",
+          "credit": "Vianney",
+          "firstKey": "2021-29",
+          "firstDate": "19/07/2021",
+          "lastKey": "2021-43",
+          "lastDate": "25/10/2021",
+          "weeks": 15,
+          "peak": 17,
+          "peakKey": "2021-37",
+          "peakDate": "13/09/2021"
+        },
+        {
+          "key": "hallelujah|vianney",
+          "title": "Hallelujah",
+          "credit": "Vianney",
+          "firstKey": "2025-18",
+          "firstDate": "28/04/2025",
+          "lastKey": "2025-24",
+          "lastDate": "09/06/2025",
+          "weeks": 7,
+          "peak": 19,
+          "peakKey": "2025-20",
+          "peakDate": "12/05/2025"
+        },
+        {
+          "key": "on est bien comme ca|vianney",
+          "title": "On est bien comme ça",
+          "credit": "Vianney",
+          "firstKey": "2016-05",
+          "firstDate": "01/02/2016",
+          "lastKey": "2016-19",
+          "lastDate": "09/05/2016",
+          "weeks": 15,
+          "peak": 27,
+          "peakKey": "2016-15",
+          "peakDate": "11/04/2016"
+        },
+        {
+          "key": "le fils a papa|vianney",
+          "title": "Le fils à papa",
+          "credit": "Vianney",
+          "firstKey": "2018-17",
+          "firstDate": "23/04/2018",
+          "lastKey": "2018-27",
+          "lastDate": "02/07/2018",
+          "weeks": 11,
+          "peak": 30,
+          "peakKey": "2018-21",
+          "peakDate": "21/05/2018"
+        },
+        {
+          "key": "pas la|vianney",
+          "title": "Pas là",
+          "credit": "Vianney",
+          "firstKey": "2014-53",
+          "firstDate": "29/12/2014",
+          "lastKey": "2015-10",
+          "lastDate": "02/03/2015",
+          "weeks": 5,
+          "peak": 48,
+          "peakKey": "2014-53",
+          "peakDate": "29/12/2014"
+        }
+      ],
+      "trackCount": 14,
+      "totalWeeks": 278,
+      "bestPeak": 1,
+      "firstYear": 2014,
+      "lastYear": 2026,
+      "firstKey": "2014-53",
+      "firstDate": "29/12/2014",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "lara fabian",
       "name": "Lara Fabian",
       "tracks": [
@@ -24497,203 +24694,6 @@
       "lastDate": "18/06/2007"
     },
     {
-      "id": "vianney",
-      "name": "Vianney",
-      "tracks": [
-        {
-          "key": "beau papa|vianney",
-          "title": "Beau-papa",
-          "credit": "Vianney",
-          "firstKey": "2020-36",
-          "firstDate": "31/08/2020",
-          "lastKey": "2021-17",
-          "lastDate": "26/04/2021",
-          "weeks": 35,
-          "peak": 1,
-          "peakKey": "2020-44",
-          "peakDate": "26/10/2020"
-        },
-        {
-          "key": "je m en vais|vianney",
-          "title": "Je m'en vais",
-          "credit": "Vianney",
-          "firstKey": "2016-44",
-          "firstDate": "31/10/2016",
-          "lastKey": "2017-25",
-          "lastDate": "19/06/2017",
-          "weeks": 35,
-          "peak": 1,
-          "peakKey": "2017-04",
-          "peakDate": "23/01/2017"
-        },
-        {
-          "key": "moi aimer toi|vianney",
-          "title": "Moi aimer toi",
-          "credit": "Vianney",
-          "firstKey": "2017-12",
-          "firstDate": "20/03/2017",
-          "lastKey": "2017-39",
-          "lastDate": "25/09/2017",
-          "weeks": 27,
-          "peak": 4,
-          "peakKey": "2017-22",
-          "peakDate": "29/05/2017"
-        },
-        {
-          "key": "n attendons pas|vianney",
-          "title": "N'attendons pas",
-          "credit": "Vianney",
-          "firstKey": "2020-19",
-          "firstDate": "04/05/2020",
-          "lastKey": "2020-36",
-          "lastDate": "31/08/2020",
-          "weeks": 18,
-          "peak": 4,
-          "peakKey": "2020-24",
-          "peakDate": "08/06/2020"
-        },
-        {
-          "key": "d or et d etain|vianney",
-          "title": "D'or et d'etain",
-          "credit": "Vianney",
-          "firstKey": "2026-36",
-          "firstDate": "31/08/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 12,
-          "peak": 4,
-          "peakKey": "2026-43",
-          "peakDate": "19/10/2026"
-        },
-        {
-          "key": "dumbo|vianney",
-          "title": "Dumbo",
-          "credit": "Vianney",
-          "firstKey": "2017-32",
-          "firstDate": "07/08/2017",
-          "lastKey": "2018-13",
-          "lastDate": "26/03/2018",
-          "weeks": 32,
-          "peak": 5,
-          "peakKey": "2018-04",
-          "peakDate": "22/01/2018"
-        },
-        {
-          "key": "pour de vrai|vianney",
-          "title": "Pour de vrai",
-          "credit": "Vianney",
-          "firstKey": "2021-07",
-          "firstDate": "15/02/2021",
-          "lastKey": "2021-32",
-          "lastDate": "09/08/2021",
-          "weeks": 26,
-          "peak": 6,
-          "peakKey": "2021-18",
-          "peakDate": "03/05/2021"
-        },
-        {
-          "key": "nos lendemains|vianney",
-          "title": "Nos lendemains",
-          "credit": "Vianney",
-          "firstKey": "2021-45",
-          "firstDate": "08/11/2021",
-          "lastKey": "2022-07",
-          "lastDate": "14/02/2022",
-          "weeks": 16,
-          "peak": 12,
-          "peakKey": "2021-52",
-          "peakDate": "27/12/2021"
-        },
-        {
-          "key": "je suis fou|vianney",
-          "title": "Je suis fou",
-          "credit": "Vianney feat. Kendji Girac & Soprano",
-          "firstKey": "2023-49",
-          "firstDate": "04/12/2023",
-          "lastKey": "2024-18",
-          "lastDate": "29/04/2024",
-          "weeks": 23,
-          "peak": 13,
-          "peakKey": "2024-12",
-          "peakDate": "18/03/2024"
-        },
-        {
-          "key": "les imbeciles|vianney",
-          "title": "Les imbéciles",
-          "credit": "Vianney",
-          "firstKey": "2021-29",
-          "firstDate": "19/07/2021",
-          "lastKey": "2021-43",
-          "lastDate": "25/10/2021",
-          "weeks": 15,
-          "peak": 17,
-          "peakKey": "2021-37",
-          "peakDate": "13/09/2021"
-        },
-        {
-          "key": "hallelujah|vianney",
-          "title": "Hallelujah",
-          "credit": "Vianney",
-          "firstKey": "2025-18",
-          "firstDate": "28/04/2025",
-          "lastKey": "2025-24",
-          "lastDate": "09/06/2025",
-          "weeks": 7,
-          "peak": 19,
-          "peakKey": "2025-20",
-          "peakDate": "12/05/2025"
-        },
-        {
-          "key": "on est bien comme ca|vianney",
-          "title": "On est bien comme ça",
-          "credit": "Vianney",
-          "firstKey": "2016-05",
-          "firstDate": "01/02/2016",
-          "lastKey": "2016-19",
-          "lastDate": "09/05/2016",
-          "weeks": 15,
-          "peak": 27,
-          "peakKey": "2016-15",
-          "peakDate": "11/04/2016"
-        },
-        {
-          "key": "le fils a papa|vianney",
-          "title": "Le fils à papa",
-          "credit": "Vianney",
-          "firstKey": "2018-17",
-          "firstDate": "23/04/2018",
-          "lastKey": "2018-27",
-          "lastDate": "02/07/2018",
-          "weeks": 11,
-          "peak": 30,
-          "peakKey": "2018-21",
-          "peakDate": "21/05/2018"
-        },
-        {
-          "key": "pas la|vianney",
-          "title": "Pas là",
-          "credit": "Vianney",
-          "firstKey": "2014-53",
-          "firstDate": "29/12/2014",
-          "lastKey": "2015-10",
-          "lastDate": "02/03/2015",
-          "weeks": 5,
-          "peak": 48,
-          "peakKey": "2014-53",
-          "peakDate": "29/12/2014"
-        }
-      ],
-      "trackCount": 14,
-      "totalWeeks": 277,
-      "bestPeak": 1,
-      "firstYear": 2014,
-      "lastYear": 2026,
-      "firstKey": "2014-53",
-      "firstDate": "29/12/2014",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
-    },
-    {
       "id": "christophe mae",
       "name": "Christophe Maé",
       "tracks": [
@@ -24859,12 +24859,12 @@
           "credit": "Christophe Maé",
           "firstKey": "2026-47",
           "firstDate": "16/11/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 1,
-          "peak": 48,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 2,
+          "peak": 46,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
         },
         {
           "key": "la vie d artiste|christophe mae",
@@ -24881,14 +24881,14 @@
         }
       ],
       "trackCount": 14,
-      "totalWeeks": 265,
+      "totalWeeks": 266,
       "bestPeak": 1,
       "firstYear": 2007,
       "lastYear": 2026,
       "firstKey": "2007-20",
       "firstDate": "14/05/2007",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "taylor swift",
@@ -24973,6 +24973,19 @@
           "peakDate": "22/04/2013"
         },
         {
+          "key": "patient zero|taylor swift",
+          "title": "Patient zero",
+          "credit": "Taylor Swift",
+          "firstKey": "2026-40",
+          "firstDate": "28/09/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 7,
+          "peak": 14,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
+        },
+        {
           "key": "shake it off|taylor swift",
           "title": "Shake it off",
           "credit": "Taylor Swift",
@@ -25051,19 +25064,6 @@
           "peakDate": "06/03/2023"
         },
         {
-          "key": "patient zero|taylor swift",
-          "title": "Patient zero",
-          "credit": "Taylor Swift",
-          "firstKey": "2026-40",
-          "firstDate": "28/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 6,
-          "peak": 41,
-          "peakKey": "2026-44",
-          "peakDate": "26/10/2026"
-        },
-        {
           "key": "style|taylor swift",
           "title": "Style",
           "credit": "Taylor Swift",
@@ -25078,14 +25078,14 @@
         }
       ],
       "trackCount": 14,
-      "totalWeeks": 252,
+      "totalWeeks": 253,
       "bestPeak": 1,
       "firstYear": 2009,
       "lastYear": 2026,
       "firstKey": "2009-29",
       "firstDate": "13/07/2009",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "sean paul",
@@ -25424,9 +25424,9 @@
           "credit": "Angele",
           "firstKey": "2026-37",
           "firstDate": "07/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 9,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 10,
           "peak": 27,
           "peakKey": "2026-40",
           "peakDate": "28/09/2026"
@@ -25472,14 +25472,14 @@
         }
       ],
       "trackCount": 14,
-      "totalWeeks": 243,
+      "totalWeeks": 244,
       "bestPeak": 1,
       "firstYear": 2019,
       "lastYear": 2026,
       "firstKey": "2019-09",
       "firstDate": "25/02/2019",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "jennifer lopez",
@@ -25924,9 +25924,9 @@
           "credit": "Ariana Grande",
           "firstKey": "2026-24",
           "firstDate": "08/06/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 24,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 25,
           "peak": 3,
           "peakKey": "2026-41",
           "peakDate": "05/10/2026"
@@ -26063,14 +26063,14 @@
         }
       ],
       "trackCount": 14,
-      "totalWeeks": 196,
+      "totalWeeks": 197,
       "bestPeak": 1,
       "firstYear": 2014,
       "lastYear": 2026,
       "firstKey": "2014-21",
       "firstDate": "19/05/2014",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "michel sardou",
@@ -31063,9 +31063,9 @@
           "credit": "Ofenbach, Starsailor",
           "firstKey": "2026-24",
           "firstDate": "08/06/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 24,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 25,
           "peak": 3,
           "peakKey": "2026-35",
           "peakDate": "24/08/2026"
@@ -31189,14 +31189,14 @@
         }
       ],
       "trackCount": 12,
-      "totalWeeks": 208,
+      "totalWeeks": 209,
       "bestPeak": 2,
       "firstYear": 2017,
       "lastYear": 2026,
       "firstKey": "2017-04",
       "firstDate": "23/01/2017",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "claudio capeo",
@@ -40151,23 +40151,23 @@
           "credit": "Bruno Mars",
           "firstKey": "2026-32",
           "firstDate": "03/08/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 14,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 15,
           "peak": 26,
           "peakKey": "2026-43",
           "peakDate": "19/10/2026"
         }
       ],
       "trackCount": 9,
-      "totalWeeks": 189,
+      "totalWeeks": 190,
       "bestPeak": 1,
       "firstYear": 2012,
       "lastYear": 2026,
       "firstKey": "2012-46",
       "firstDate": "12/11/2012",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "onerepublic",
@@ -44165,9 +44165,9 @@
           "credit": "Niska, litleboy lsbeats767 & Miimii KDS",
           "firstKey": "2026-37",
           "firstDate": "07/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 11,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 12,
           "peak": 42,
           "peakKey": "2026-43",
           "peakDate": "19/10/2026"
@@ -44252,14 +44252,14 @@
         }
       ],
       "trackCount": 9,
-      "totalWeeks": 87,
+      "totalWeeks": 88,
       "bestPeak": 19,
       "firstYear": 2017,
       "lastYear": 2026,
       "firstKey": "2017-35",
       "firstDate": "28/08/2017",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "cauet",
@@ -54874,9 +54874,9 @@
           "credit": "Tiakola",
           "firstKey": "2026-28",
           "firstDate": "06/07/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 20,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 21,
           "peak": 25,
           "peakKey": "2026-47",
           "peakDate": "16/11/2026"
@@ -54961,14 +54961,120 @@
         }
       ],
       "trackCount": 7,
-      "totalWeeks": 56,
+      "totalWeeks": 57,
       "bestPeak": 25,
       "firstYear": 2022,
       "lastYear": 2026,
       "firstKey": "2022-21",
       "firstDate": "23/05/2022",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
+      "id": "eddy de pretto",
+      "name": "Eddy De Pretto",
+      "tracks": [
+        {
+          "key": "love n tendresse|eddy de pretto",
+          "title": "Love'n'tendresse",
+          "credit": "Eddy De Pretto",
+          "firstKey": "2023-39",
+          "firstDate": "25/09/2023",
+          "lastKey": "2024-11",
+          "lastDate": "11/03/2024",
+          "weeks": 22,
+          "peak": 19,
+          "peakKey": "2023-52",
+          "peakDate": "25/12/2023"
+        },
+        {
+          "key": "fete de trop|eddy de pretto",
+          "title": "Fête de trop",
+          "credit": "Eddy De Pretto",
+          "firstKey": "2017-45",
+          "firstDate": "06/11/2017",
+          "lastKey": "2018-04",
+          "lastDate": "22/01/2018",
+          "weeks": 12,
+          "peak": 34,
+          "peakKey": "2017-53",
+          "peakDate": "01/01/2018"
+        },
+        {
+          "key": "kid|eddy de pretto",
+          "title": "Kid",
+          "credit": "Eddy De Pretto",
+          "firstKey": "2018-32",
+          "firstDate": "06/08/2018",
+          "lastKey": "2018-42",
+          "lastDate": "15/10/2018",
+          "weeks": 10,
+          "peak": 39,
+          "peakKey": "2018-41",
+          "peakDate": "08/10/2018"
+        },
+        {
+          "key": "sous influence|eddy de pretto",
+          "title": "Sous influence",
+          "credit": "Eddy De Pretto",
+          "firstKey": "2026-48",
+          "firstDate": "23/11/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 1,
+          "peak": 41,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
+        },
+        {
+          "key": "random|eddy de pretto",
+          "title": "Random",
+          "credit": "Eddy De Pretto",
+          "firstKey": "2019-08",
+          "firstDate": "18/02/2019",
+          "lastKey": "2019-14",
+          "lastDate": "01/04/2019",
+          "weeks": 7,
+          "peak": 43,
+          "peakKey": "2019-13",
+          "peakDate": "25/03/2019"
+        },
+        {
+          "key": "bateaux mouches|eddy de pretto",
+          "title": "Bateaux-mouches",
+          "credit": "Eddy De Pretto",
+          "firstKey": "2021-13",
+          "firstDate": "29/03/2021",
+          "lastKey": "2021-13",
+          "lastDate": "29/03/2021",
+          "weeks": 1,
+          "peak": 51,
+          "peakKey": "2021-13",
+          "peakDate": "29/03/2021"
+        },
+        {
+          "key": "etre biennn|eddy de pretto",
+          "title": "Etre biennn",
+          "credit": "Eddy De Pretto",
+          "firstKey": "2024-42",
+          "firstDate": "14/10/2024",
+          "lastKey": "2024-43",
+          "lastDate": "21/10/2024",
+          "weeks": 2,
+          "peak": 54,
+          "peakKey": "2024-42",
+          "peakDate": "14/10/2024"
+        }
+      ],
+      "trackCount": 7,
+      "totalWeeks": 55,
+      "bestPeak": 19,
+      "firstYear": 2017,
+      "lastYear": 2026,
+      "firstKey": "2017-45",
+      "firstDate": "06/11/2017",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "claude francois",
@@ -59381,6 +59487,99 @@
       "lastDate": "15/08/2011"
     },
     {
+      "id": "eva",
+      "name": "Eva",
+      "tracks": [
+        {
+          "key": "plus belle la vie|eva",
+          "title": "Plus belle la vie",
+          "credit": "Eva",
+          "firstKey": "2005-29",
+          "firstDate": "18/07/2005",
+          "lastKey": "2011-44",
+          "lastDate": "31/10/2011",
+          "weeks": 21,
+          "peak": 7,
+          "peakKey": "2005-31",
+          "peakDate": "01/08/2005"
+        },
+        {
+          "key": "sur la piste|eva",
+          "title": "Sur la piste",
+          "credit": "Eva",
+          "firstKey": "2026-36",
+          "firstDate": "31/08/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 13,
+          "peak": 7,
+          "peakKey": "2026-43",
+          "peakDate": "19/10/2026"
+        },
+        {
+          "key": "coeur noir|eva",
+          "title": "Coeur noir",
+          "credit": "Eva",
+          "firstKey": "2020-52",
+          "firstDate": "21/12/2020",
+          "lastKey": "2021-17",
+          "lastDate": "26/04/2021",
+          "weeks": 18,
+          "peak": 19,
+          "peakKey": "2021-12",
+          "peakDate": "22/03/2021"
+        },
+        {
+          "key": "bottega|eva",
+          "title": "Bottega",
+          "credit": "Eva",
+          "firstKey": "2024-15",
+          "firstDate": "08/04/2024",
+          "lastKey": "2024-28",
+          "lastDate": "08/07/2024",
+          "weeks": 14,
+          "peak": 25,
+          "peakKey": "2024-27",
+          "peakDate": "01/07/2024"
+        },
+        {
+          "key": "je pourrais|eva",
+          "title": "Je pourrais",
+          "credit": "Eva",
+          "firstKey": "2006-07",
+          "firstDate": "13/02/2006",
+          "lastKey": "2006-14",
+          "lastDate": "03/04/2006",
+          "weeks": 8,
+          "peak": 36,
+          "peakKey": "2006-08",
+          "peakDate": "20/02/2006"
+        },
+        {
+          "key": "on fleek|eva",
+          "title": "On fleek",
+          "credit": "Eva feat. Lartiste",
+          "firstKey": "2019-06",
+          "firstDate": "04/02/2019",
+          "lastKey": "2019-11",
+          "lastDate": "11/03/2019",
+          "weeks": 6,
+          "peak": 50,
+          "peakKey": "2019-09",
+          "peakDate": "25/02/2019"
+        }
+      ],
+      "trackCount": 6,
+      "totalWeeks": 80,
+      "bestPeak": 7,
+      "firstYear": 2005,
+      "lastYear": 2026,
+      "firstKey": "2005-29",
+      "firstDate": "18/07/2005",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "les vagabonds",
       "name": "Les Vagabonds",
       "tracks": [
@@ -59472,99 +59671,6 @@
       "firstDate": "21/01/1990",
       "lastKey": "1992-05",
       "lastDate": "02/02/1992"
-    },
-    {
-      "id": "eva",
-      "name": "Eva",
-      "tracks": [
-        {
-          "key": "plus belle la vie|eva",
-          "title": "Plus belle la vie",
-          "credit": "Eva",
-          "firstKey": "2005-29",
-          "firstDate": "18/07/2005",
-          "lastKey": "2011-44",
-          "lastDate": "31/10/2011",
-          "weeks": 21,
-          "peak": 7,
-          "peakKey": "2005-31",
-          "peakDate": "01/08/2005"
-        },
-        {
-          "key": "sur la piste|eva",
-          "title": "Sur la piste",
-          "credit": "Eva",
-          "firstKey": "2026-36",
-          "firstDate": "31/08/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 12,
-          "peak": 7,
-          "peakKey": "2026-43",
-          "peakDate": "19/10/2026"
-        },
-        {
-          "key": "coeur noir|eva",
-          "title": "Coeur noir",
-          "credit": "Eva",
-          "firstKey": "2020-52",
-          "firstDate": "21/12/2020",
-          "lastKey": "2021-17",
-          "lastDate": "26/04/2021",
-          "weeks": 18,
-          "peak": 19,
-          "peakKey": "2021-12",
-          "peakDate": "22/03/2021"
-        },
-        {
-          "key": "bottega|eva",
-          "title": "Bottega",
-          "credit": "Eva",
-          "firstKey": "2024-15",
-          "firstDate": "08/04/2024",
-          "lastKey": "2024-28",
-          "lastDate": "08/07/2024",
-          "weeks": 14,
-          "peak": 25,
-          "peakKey": "2024-27",
-          "peakDate": "01/07/2024"
-        },
-        {
-          "key": "je pourrais|eva",
-          "title": "Je pourrais",
-          "credit": "Eva",
-          "firstKey": "2006-07",
-          "firstDate": "13/02/2006",
-          "lastKey": "2006-14",
-          "lastDate": "03/04/2006",
-          "weeks": 8,
-          "peak": 36,
-          "peakKey": "2006-08",
-          "peakDate": "20/02/2006"
-        },
-        {
-          "key": "on fleek|eva",
-          "title": "On fleek",
-          "credit": "Eva feat. Lartiste",
-          "firstKey": "2019-06",
-          "firstDate": "04/02/2019",
-          "lastKey": "2019-11",
-          "lastDate": "11/03/2019",
-          "weeks": 6,
-          "peak": 50,
-          "peakKey": "2019-09",
-          "peakDate": "25/02/2019"
-        }
-      ],
-      "trackCount": 6,
-      "totalWeeks": 79,
-      "bestPeak": 7,
-      "firstYear": 2005,
-      "lastYear": 2026,
-      "firstKey": "2005-29",
-      "firstDate": "18/07/2005",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "noir desir",
@@ -61427,99 +61533,6 @@
       "lastDate": "20/08/2007"
     },
     {
-      "id": "eddy de pretto",
-      "name": "Eddy De Pretto",
-      "tracks": [
-        {
-          "key": "love n tendresse|eddy de pretto",
-          "title": "Love'n'tendresse",
-          "credit": "Eddy De Pretto",
-          "firstKey": "2023-39",
-          "firstDate": "25/09/2023",
-          "lastKey": "2024-11",
-          "lastDate": "11/03/2024",
-          "weeks": 22,
-          "peak": 19,
-          "peakKey": "2023-52",
-          "peakDate": "25/12/2023"
-        },
-        {
-          "key": "fete de trop|eddy de pretto",
-          "title": "Fête de trop",
-          "credit": "Eddy De Pretto",
-          "firstKey": "2017-45",
-          "firstDate": "06/11/2017",
-          "lastKey": "2018-04",
-          "lastDate": "22/01/2018",
-          "weeks": 12,
-          "peak": 34,
-          "peakKey": "2017-53",
-          "peakDate": "01/01/2018"
-        },
-        {
-          "key": "kid|eddy de pretto",
-          "title": "Kid",
-          "credit": "Eddy De Pretto",
-          "firstKey": "2018-32",
-          "firstDate": "06/08/2018",
-          "lastKey": "2018-42",
-          "lastDate": "15/10/2018",
-          "weeks": 10,
-          "peak": 39,
-          "peakKey": "2018-41",
-          "peakDate": "08/10/2018"
-        },
-        {
-          "key": "random|eddy de pretto",
-          "title": "Random",
-          "credit": "Eddy De Pretto",
-          "firstKey": "2019-08",
-          "firstDate": "18/02/2019",
-          "lastKey": "2019-14",
-          "lastDate": "01/04/2019",
-          "weeks": 7,
-          "peak": 43,
-          "peakKey": "2019-13",
-          "peakDate": "25/03/2019"
-        },
-        {
-          "key": "bateaux mouches|eddy de pretto",
-          "title": "Bateaux-mouches",
-          "credit": "Eddy De Pretto",
-          "firstKey": "2021-13",
-          "firstDate": "29/03/2021",
-          "lastKey": "2021-13",
-          "lastDate": "29/03/2021",
-          "weeks": 1,
-          "peak": 51,
-          "peakKey": "2021-13",
-          "peakDate": "29/03/2021"
-        },
-        {
-          "key": "etre biennn|eddy de pretto",
-          "title": "Etre biennn",
-          "credit": "Eddy De Pretto",
-          "firstKey": "2024-42",
-          "firstDate": "14/10/2024",
-          "lastKey": "2024-43",
-          "lastDate": "21/10/2024",
-          "weeks": 2,
-          "peak": 54,
-          "peakKey": "2024-42",
-          "peakDate": "14/10/2024"
-        }
-      ],
-      "trackCount": 6,
-      "totalWeeks": 54,
-      "bestPeak": 19,
-      "firstYear": 2017,
-      "lastYear": 2024,
-      "firstKey": "2017-45",
-      "firstDate": "06/11/2017",
-      "lastKey": "2024-43",
-      "lastDate": "21/10/2024"
-    },
-    {
       "id": "zaz",
       "name": "Zaz",
       "tracks": [
@@ -62913,9 +62926,9 @@
           "credit": "Joseph Kamel feat. Vitaa",
           "firstKey": "2026-41",
           "firstDate": "05/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 7,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 8,
           "peak": 6,
           "peakKey": "2026-44",
           "peakDate": "26/10/2026"
@@ -62961,14 +62974,14 @@
         }
       ],
       "trackCount": 5,
-      "totalWeeks": 108,
+      "totalWeeks": 109,
       "bestPeak": 3,
       "firstYear": 2023,
       "lastYear": 2026,
       "firstKey": "2023-34",
       "firstDate": "21/08/2023",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "julian perretta",
@@ -70753,9 +70766,9 @@
           "credit": "Teddy Swims",
           "firstKey": "2026-19",
           "firstDate": "04/05/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 29,
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 30,
           "peak": 2,
           "peakKey": "2026-32",
           "peakDate": "03/08/2026"
@@ -70788,14 +70801,14 @@
         }
       ],
       "trackCount": 4,
-      "totalWeeks": 135,
+      "totalWeeks": 136,
       "bestPeak": 2,
       "firstYear": 2023,
       "lastYear": 2026,
       "firstKey": "2023-47",
       "firstDate": "20/11/2023",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "helmut fritz",
@@ -71669,6 +71682,73 @@
       "lastDate": "17/12/2012"
     },
     {
+      "id": "karol g",
+      "name": "Karol G",
+      "tracks": [
+        {
+          "key": "si antes te hubiera conocido|karol g",
+          "title": "Si antes te hubiera conocido",
+          "credit": "Karol G",
+          "firstKey": "2024-31",
+          "firstDate": "29/07/2024",
+          "lastKey": "2025-34",
+          "lastDate": "18/08/2025",
+          "weeks": 53,
+          "peak": 1,
+          "peakKey": "2024-39",
+          "peakDate": "23/09/2024"
+        },
+        {
+          "key": "tusa|karol g",
+          "title": "Tusa",
+          "credit": "Karol G feat. Nicki Minaj",
+          "firstKey": "2020-07",
+          "firstDate": "10/02/2020",
+          "lastKey": "2020-39",
+          "lastDate": "21/09/2020",
+          "weeks": 33,
+          "peak": 2,
+          "peakKey": "2020-18",
+          "peakDate": "27/04/2020"
+        },
+        {
+          "key": "bby wow|karol g",
+          "title": "Bby wow",
+          "credit": "Karol G",
+          "firstKey": "2026-40",
+          "firstDate": "28/09/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 9,
+          "peak": 2,
+          "peakKey": "2026-47",
+          "peakDate": "16/11/2026"
+        },
+        {
+          "key": "latina foreva|karol g",
+          "title": "Latina foreva",
+          "credit": "Karol G",
+          "firstKey": "2025-29",
+          "firstDate": "14/07/2025",
+          "lastKey": "2025-29",
+          "lastDate": "14/07/2025",
+          "weeks": 1,
+          "peak": 45,
+          "peakKey": "2025-29",
+          "peakDate": "14/07/2025"
+        }
+      ],
+      "trackCount": 4,
+      "totalWeeks": 96,
+      "bestPeak": 1,
+      "firstYear": 2020,
+      "lastYear": 2026,
+      "firstKey": "2020-07",
+      "firstDate": "10/02/2020",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "taio cruz",
       "name": "Taio Cruz",
       "tracks": [
@@ -71801,73 +71881,6 @@
       "firstDate": "15/09/2008",
       "lastKey": "2011-13",
       "lastDate": "28/03/2011"
-    },
-    {
-      "id": "karol g",
-      "name": "Karol G",
-      "tracks": [
-        {
-          "key": "si antes te hubiera conocido|karol g",
-          "title": "Si antes te hubiera conocido",
-          "credit": "Karol G",
-          "firstKey": "2024-31",
-          "firstDate": "29/07/2024",
-          "lastKey": "2025-34",
-          "lastDate": "18/08/2025",
-          "weeks": 53,
-          "peak": 1,
-          "peakKey": "2024-39",
-          "peakDate": "23/09/2024"
-        },
-        {
-          "key": "tusa|karol g",
-          "title": "Tusa",
-          "credit": "Karol G feat. Nicki Minaj",
-          "firstKey": "2020-07",
-          "firstDate": "10/02/2020",
-          "lastKey": "2020-39",
-          "lastDate": "21/09/2020",
-          "weeks": 33,
-          "peak": 2,
-          "peakKey": "2020-18",
-          "peakDate": "27/04/2020"
-        },
-        {
-          "key": "bby wow|karol g",
-          "title": "Bby wow",
-          "credit": "Karol G",
-          "firstKey": "2026-40",
-          "firstDate": "28/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 8,
-          "peak": 2,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        },
-        {
-          "key": "latina foreva|karol g",
-          "title": "Latina foreva",
-          "credit": "Karol G",
-          "firstKey": "2025-29",
-          "firstDate": "14/07/2025",
-          "lastKey": "2025-29",
-          "lastDate": "14/07/2025",
-          "weeks": 1,
-          "peak": 45,
-          "peakKey": "2025-29",
-          "peakDate": "14/07/2025"
-        }
-      ],
-      "trackCount": 4,
-      "totalWeeks": 95,
-      "bestPeak": 1,
-      "firstYear": 2020,
-      "lastYear": 2026,
-      "firstKey": "2020-07",
-      "firstDate": "10/02/2020",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "rosalia",
@@ -72387,23 +72400,23 @@
           "credit": "Charlotte Cardin",
           "firstKey": "2026-46",
           "firstDate": "09/11/2026",
-          "lastKey": "2026-46",
-          "lastDate": "09/11/2026",
-          "weeks": 1,
-          "peak": 58,
-          "peakKey": "2026-46",
-          "peakDate": "09/11/2026"
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 2,
+          "peak": 57,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
         }
       ],
       "trackCount": 4,
-      "totalWeeks": 86,
+      "totalWeeks": 87,
       "bestPeak": 2,
       "firstYear": 2025,
       "lastYear": 2026,
       "firstKey": "2025-06",
       "firstDate": "03/02/2025",
-      "lastKey": "2026-46",
-      "lastDate": "09/11/2026"
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "tom gregory",
@@ -72741,6 +72754,73 @@
       "lastDate": "01/05/2000"
     },
     {
+      "id": "rnboi",
+      "name": "RnBoi",
+      "tracks": [
+        {
+          "key": "j assume|rnboi",
+          "title": "J'assume",
+          "credit": "RnBoi",
+          "firstKey": "2026-44",
+          "firstDate": "26/10/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 5,
+          "peak": 16,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
+        },
+        {
+          "key": "elle voulait|rnboi",
+          "title": "Elle voulait",
+          "credit": "RnBoi",
+          "firstKey": "2026-15",
+          "firstDate": "06/04/2026",
+          "lastKey": "2026-36",
+          "lastDate": "31/08/2026",
+          "weeks": 22,
+          "peak": 23,
+          "peakKey": "2026-28",
+          "peakDate": "06/07/2026"
+        },
+        {
+          "key": "mon bebe|rnboi",
+          "title": "Mon bebe",
+          "credit": "RnBoi",
+          "firstKey": "2025-45",
+          "firstDate": "03/11/2025",
+          "lastKey": "2026-22",
+          "lastDate": "25/05/2026",
+          "weeks": 31,
+          "peak": 31,
+          "peakKey": "2026-10",
+          "peakDate": "02/03/2026"
+        },
+        {
+          "key": "avec moi|rnboi",
+          "title": "Avec moi",
+          "credit": "RnBoi feat. Nono La Grinta",
+          "firstKey": "2026-05",
+          "firstDate": "26/01/2026",
+          "lastKey": "2026-27",
+          "lastDate": "29/06/2026",
+          "weeks": 22,
+          "peak": 35,
+          "peakKey": "2026-09",
+          "peakDate": "23/02/2026"
+        }
+      ],
+      "trackCount": 4,
+      "totalWeeks": 80,
+      "bestPeak": 16,
+      "firstYear": 2025,
+      "lastYear": 2026,
+      "firstKey": "2025-45",
+      "firstDate": "03/11/2025",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "geri halliwell",
       "name": "Geri Halliwell",
       "tracks": [
@@ -72806,73 +72886,6 @@
       "firstDate": "17/05/1999",
       "lastKey": "2002-12",
       "lastDate": "18/03/2002"
-    },
-    {
-      "id": "rnboi",
-      "name": "RnBoi",
-      "tracks": [
-        {
-          "key": "j assume|rnboi",
-          "title": "J'assume",
-          "credit": "RnBoi",
-          "firstKey": "2026-44",
-          "firstDate": "26/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 4,
-          "peak": 17,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        },
-        {
-          "key": "elle voulait|rnboi",
-          "title": "Elle voulait",
-          "credit": "RnBoi",
-          "firstKey": "2026-15",
-          "firstDate": "06/04/2026",
-          "lastKey": "2026-36",
-          "lastDate": "31/08/2026",
-          "weeks": 22,
-          "peak": 23,
-          "peakKey": "2026-28",
-          "peakDate": "06/07/2026"
-        },
-        {
-          "key": "mon bebe|rnboi",
-          "title": "Mon bebe",
-          "credit": "RnBoi",
-          "firstKey": "2025-45",
-          "firstDate": "03/11/2025",
-          "lastKey": "2026-22",
-          "lastDate": "25/05/2026",
-          "weeks": 31,
-          "peak": 31,
-          "peakKey": "2026-10",
-          "peakDate": "02/03/2026"
-        },
-        {
-          "key": "avec moi|rnboi",
-          "title": "Avec moi",
-          "credit": "RnBoi feat. Nono La Grinta",
-          "firstKey": "2026-05",
-          "firstDate": "26/01/2026",
-          "lastKey": "2026-27",
-          "lastDate": "29/06/2026",
-          "weeks": 22,
-          "peak": 35,
-          "peakKey": "2026-09",
-          "peakDate": "23/02/2026"
-        }
-      ],
-      "trackCount": 4,
-      "totalWeeks": 79,
-      "bestPeak": 17,
-      "firstYear": 2025,
-      "lastYear": 2026,
-      "firstKey": "2025-45",
-      "firstDate": "03/11/2025",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "boney m",
@@ -74550,6 +74563,73 @@
       "lastDate": "18/10/2021"
     },
     {
+      "id": "marine",
+      "name": "Marine",
+      "tracks": [
+        {
+          "key": "ma faute|marine",
+          "title": "Ma faute (version 2025)",
+          "credit": "Marine",
+          "firstKey": "2025-06",
+          "firstDate": "03/02/2025",
+          "lastKey": "2025-25",
+          "lastDate": "16/06/2025",
+          "weeks": 20,
+          "peak": 8,
+          "peakKey": "2025-14",
+          "peakDate": "31/03/2025"
+        },
+        {
+          "key": "coeur maladroit|marine",
+          "title": "Coeur maladroit",
+          "credit": "Marine",
+          "firstKey": "2025-25",
+          "firstDate": "16/06/2025",
+          "lastKey": "2026-06",
+          "lastDate": "02/02/2026",
+          "weeks": 35,
+          "peak": 11,
+          "peakKey": "2025-33",
+          "peakDate": "11/08/2025"
+        },
+        {
+          "key": "tricheur|marine",
+          "title": "Tricheur",
+          "credit": "Marine",
+          "firstKey": "2026-43",
+          "firstDate": "19/10/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 6,
+          "peak": 23,
+          "peakKey": "2026-47",
+          "peakDate": "16/11/2026"
+        },
+        {
+          "key": "escroc|marine",
+          "title": "Escroc",
+          "credit": "Marine",
+          "firstKey": "2026-25",
+          "firstDate": "15/06/2026",
+          "lastKey": "2026-35",
+          "lastDate": "24/08/2026",
+          "weeks": 4,
+          "peak": 44,
+          "peakKey": "2026-27",
+          "peakDate": "29/06/2026"
+        }
+      ],
+      "trackCount": 4,
+      "totalWeeks": 65,
+      "bestPeak": 8,
+      "firstYear": 2025,
+      "lastYear": 2026,
+      "firstKey": "2025-06",
+      "firstDate": "03/02/2025",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "kpop demon hunters cast",
       "name": "KPop Demon Hunters Cast",
       "tracks": [
@@ -74749,73 +74829,6 @@
       "firstDate": "08/04/2002",
       "lastKey": "2007-24",
       "lastDate": "11/06/2007"
-    },
-    {
-      "id": "marine",
-      "name": "Marine",
-      "tracks": [
-        {
-          "key": "ma faute|marine",
-          "title": "Ma faute (version 2025)",
-          "credit": "Marine",
-          "firstKey": "2025-06",
-          "firstDate": "03/02/2025",
-          "lastKey": "2025-25",
-          "lastDate": "16/06/2025",
-          "weeks": 20,
-          "peak": 8,
-          "peakKey": "2025-14",
-          "peakDate": "31/03/2025"
-        },
-        {
-          "key": "coeur maladroit|marine",
-          "title": "Coeur maladroit",
-          "credit": "Marine",
-          "firstKey": "2025-25",
-          "firstDate": "16/06/2025",
-          "lastKey": "2026-06",
-          "lastDate": "02/02/2026",
-          "weeks": 35,
-          "peak": 11,
-          "peakKey": "2025-33",
-          "peakDate": "11/08/2025"
-        },
-        {
-          "key": "tricheur|marine",
-          "title": "Tricheur",
-          "credit": "Marine",
-          "firstKey": "2026-43",
-          "firstDate": "19/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 5,
-          "peak": 23,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        },
-        {
-          "key": "escroc|marine",
-          "title": "Escroc",
-          "credit": "Marine",
-          "firstKey": "2026-25",
-          "firstDate": "15/06/2026",
-          "lastKey": "2026-35",
-          "lastDate": "24/08/2026",
-          "weeks": 4,
-          "peak": 44,
-          "peakKey": "2026-27",
-          "peakDate": "29/06/2026"
-        }
-      ],
-      "trackCount": 4,
-      "totalWeeks": 64,
-      "bestPeak": 8,
-      "firstYear": 2025,
-      "lastYear": 2026,
-      "firstKey": "2025-06",
-      "firstDate": "03/02/2025",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "alpha blondy",
@@ -75421,6 +75434,73 @@
       "lastDate": "09/01/2012"
     },
     {
+      "id": "olivia rodrigo",
+      "name": "Olivia Rodrigo",
+      "tracks": [
+        {
+          "key": "good 4 u|olivia rodrigo",
+          "title": "Good 4 u",
+          "credit": "Olivia Rodrigo",
+          "firstKey": "2021-30",
+          "firstDate": "26/07/2021",
+          "lastKey": "2021-44",
+          "lastDate": "01/11/2021",
+          "weeks": 15,
+          "peak": 12,
+          "peakKey": "2021-37",
+          "peakDate": "13/09/2021"
+        },
+        {
+          "key": "vampire|olivia rodrigo",
+          "title": "Vampire",
+          "credit": "Olivia Rodrigo",
+          "firstKey": "2023-31",
+          "firstDate": "31/07/2023",
+          "lastKey": "2023-46",
+          "lastDate": "13/11/2023",
+          "weeks": 15,
+          "peak": 12,
+          "peakKey": "2023-41",
+          "peakDate": "09/10/2023"
+        },
+        {
+          "key": "drop dead|olivia rodrigo",
+          "title": "Drop dead",
+          "credit": "Olivia Rodrigo",
+          "firstKey": "2026-29",
+          "firstDate": "13/07/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 20,
+          "peak": 19,
+          "peakKey": "2026-42",
+          "peakDate": "12/10/2026"
+        },
+        {
+          "key": "drivers license|olivia rodrigo",
+          "title": "Drivers license",
+          "credit": "Olivia Rodrigo",
+          "firstKey": "2021-06",
+          "firstDate": "08/02/2021",
+          "lastKey": "2021-15",
+          "lastDate": "12/04/2021",
+          "weeks": 10,
+          "peak": 21,
+          "peakKey": "2021-13",
+          "peakDate": "29/03/2021"
+        }
+      ],
+      "trackCount": 4,
+      "totalWeeks": 60,
+      "bestPeak": 12,
+      "firstYear": 2021,
+      "lastYear": 2026,
+      "firstKey": "2021-06",
+      "firstDate": "08/02/2021",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "les inconnus",
       "name": "Les Inconnus",
       "tracks": [
@@ -75687,73 +75767,6 @@
       "firstDate": "24/08/2020",
       "lastKey": "2026-19",
       "lastDate": "04/05/2026"
-    },
-    {
-      "id": "olivia rodrigo",
-      "name": "Olivia Rodrigo",
-      "tracks": [
-        {
-          "key": "good 4 u|olivia rodrigo",
-          "title": "Good 4 u",
-          "credit": "Olivia Rodrigo",
-          "firstKey": "2021-30",
-          "firstDate": "26/07/2021",
-          "lastKey": "2021-44",
-          "lastDate": "01/11/2021",
-          "weeks": 15,
-          "peak": 12,
-          "peakKey": "2021-37",
-          "peakDate": "13/09/2021"
-        },
-        {
-          "key": "vampire|olivia rodrigo",
-          "title": "Vampire",
-          "credit": "Olivia Rodrigo",
-          "firstKey": "2023-31",
-          "firstDate": "31/07/2023",
-          "lastKey": "2023-46",
-          "lastDate": "13/11/2023",
-          "weeks": 15,
-          "peak": 12,
-          "peakKey": "2023-41",
-          "peakDate": "09/10/2023"
-        },
-        {
-          "key": "drop dead|olivia rodrigo",
-          "title": "Drop dead",
-          "credit": "Olivia Rodrigo",
-          "firstKey": "2026-29",
-          "firstDate": "13/07/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 19,
-          "peak": 19,
-          "peakKey": "2026-42",
-          "peakDate": "12/10/2026"
-        },
-        {
-          "key": "drivers license|olivia rodrigo",
-          "title": "Drivers license",
-          "credit": "Olivia Rodrigo",
-          "firstKey": "2021-06",
-          "firstDate": "08/02/2021",
-          "lastKey": "2021-15",
-          "lastDate": "12/04/2021",
-          "weeks": 10,
-          "peak": 21,
-          "peakKey": "2021-13",
-          "peakDate": "29/03/2021"
-        }
-      ],
-      "trackCount": 4,
-      "totalWeeks": 59,
-      "bestPeak": 12,
-      "firstYear": 2021,
-      "lastYear": 2026,
-      "firstKey": "2021-06",
-      "firstDate": "08/02/2021",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "gerard blanc",
@@ -76292,6 +76305,73 @@
       "lastDate": "14/05/2007"
     },
     {
+      "id": "justice",
+      "name": "Justice",
+      "tracks": [
+        {
+          "key": "d a n c e|justice",
+          "title": "D.A.N.C.E.",
+          "credit": "Justice",
+          "firstKey": "2007-20",
+          "firstDate": "14/05/2007",
+          "lastKey": "2011-30",
+          "lastDate": "25/07/2011",
+          "weeks": 40,
+          "peak": 11,
+          "peakKey": "2007-34",
+          "peakDate": "20/08/2007"
+        },
+        {
+          "key": "flower in a hurricane|justice",
+          "title": "Flower in a hurricane",
+          "credit": "Justice feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard",
+          "firstKey": "2026-43",
+          "firstDate": "19/10/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 6,
+          "peak": 19,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
+        },
+        {
+          "key": "waters of nazareth|justice",
+          "title": "Waters Of Nazareth",
+          "credit": "Justice",
+          "firstKey": "2007-19",
+          "firstDate": "07/05/2007",
+          "lastKey": "2011-50",
+          "lastDate": "12/12/2011",
+          "weeks": 8,
+          "peak": 87,
+          "peakKey": "2011-50",
+          "peakDate": "12/12/2011"
+        },
+        {
+          "key": "dvno|justice",
+          "title": "DVNO",
+          "credit": "Justice",
+          "firstKey": "2008-18",
+          "firstDate": "28/04/2008",
+          "lastKey": "2008-20",
+          "lastDate": "12/05/2008",
+          "weeks": 3,
+          "peak": 94,
+          "peakKey": "2008-19",
+          "peakDate": "05/05/2008"
+        }
+      ],
+      "trackCount": 4,
+      "totalWeeks": 57,
+      "bestPeak": 11,
+      "firstYear": 2007,
+      "lastYear": 2026,
+      "firstKey": "2007-19",
+      "firstDate": "07/05/2007",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "de palmas",
       "name": "De Palmas",
       "tracks": [
@@ -76627,73 +76707,6 @@
       "lastDate": "03/01/2000"
     },
     {
-      "id": "justice",
-      "name": "Justice",
-      "tracks": [
-        {
-          "key": "d a n c e|justice",
-          "title": "D.A.N.C.E.",
-          "credit": "Justice",
-          "firstKey": "2007-20",
-          "firstDate": "14/05/2007",
-          "lastKey": "2011-30",
-          "lastDate": "25/07/2011",
-          "weeks": 40,
-          "peak": 11,
-          "peakKey": "2007-34",
-          "peakDate": "20/08/2007"
-        },
-        {
-          "key": "flower in a hurricane|justice",
-          "title": "Flower in a hurricane",
-          "credit": "Justice feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard",
-          "firstKey": "2026-43",
-          "firstDate": "19/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 5,
-          "peak": 28,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        },
-        {
-          "key": "waters of nazareth|justice",
-          "title": "Waters Of Nazareth",
-          "credit": "Justice",
-          "firstKey": "2007-19",
-          "firstDate": "07/05/2007",
-          "lastKey": "2011-50",
-          "lastDate": "12/12/2011",
-          "weeks": 8,
-          "peak": 87,
-          "peakKey": "2011-50",
-          "peakDate": "12/12/2011"
-        },
-        {
-          "key": "dvno|justice",
-          "title": "DVNO",
-          "credit": "Justice",
-          "firstKey": "2008-18",
-          "firstDate": "28/04/2008",
-          "lastKey": "2008-20",
-          "lastDate": "12/05/2008",
-          "weeks": 3,
-          "peak": 94,
-          "peakKey": "2008-19",
-          "peakDate": "05/05/2008"
-        }
-      ],
-      "trackCount": 4,
-      "totalWeeks": 56,
-      "bestPeak": 11,
-      "firstYear": 2007,
-      "lastYear": 2026,
-      "firstKey": "2007-19",
-      "firstDate": "07/05/2007",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
-    },
-    {
       "id": "purple disco machine",
       "name": "Purple Disco Machine",
       "tracks": [
@@ -76759,6 +76772,73 @@
       "firstDate": "18/12/2017",
       "lastKey": "2023-36",
       "lastDate": "04/09/2023"
+    },
+    {
+      "id": "tove lo",
+      "name": "Tove Lo",
+      "tracks": [
+        {
+          "key": "habits|tove lo",
+          "title": "Habits (Stay high)",
+          "credit": "Tove Lo",
+          "firstKey": "2014-34",
+          "firstDate": "18/08/2014",
+          "lastKey": "2014-52",
+          "lastDate": "22/12/2014",
+          "weeks": 19,
+          "peak": 2,
+          "peakKey": "2014-39",
+          "peakDate": "22/09/2014"
+        },
+        {
+          "key": "des fleurs|tove lo",
+          "title": "Des fleurs (Quota fr)",
+          "credit": "Tove Lo x Stromae",
+          "firstKey": "2026-28",
+          "firstDate": "06/07/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 21,
+          "peak": 4,
+          "peakKey": "2026-41",
+          "peakDate": "05/10/2026"
+        },
+        {
+          "key": "2 die 4|tove lo",
+          "title": "2 die 4",
+          "credit": "Tove Lo",
+          "firstKey": "2022-53",
+          "firstDate": "02/01/2023",
+          "lastKey": "2023-10",
+          "lastDate": "06/03/2023",
+          "weeks": 11,
+          "peak": 33,
+          "peakKey": "2023-08",
+          "peakDate": "20/02/2023"
+        },
+        {
+          "key": "cool girl|tove lo",
+          "title": "Cool girl",
+          "credit": "Tove Lo",
+          "firstKey": "2016-52",
+          "firstDate": "26/12/2016",
+          "lastKey": "2017-03",
+          "lastDate": "16/01/2017",
+          "weeks": 3,
+          "peak": 53,
+          "peakKey": "2017-03",
+          "peakDate": "16/01/2017"
+        }
+      ],
+      "trackCount": 4,
+      "totalWeeks": 54,
+      "bestPeak": 2,
+      "firstYear": 2014,
+      "lastYear": 2026,
+      "firstKey": "2014-34",
+      "firstDate": "18/08/2014",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "2 pac",
@@ -76893,73 +76973,6 @@
       "firstDate": "06/11/1988",
       "lastKey": "1990-16",
       "lastDate": "22/04/1990"
-    },
-    {
-      "id": "tove lo",
-      "name": "Tove Lo",
-      "tracks": [
-        {
-          "key": "habits|tove lo",
-          "title": "Habits (Stay high)",
-          "credit": "Tove Lo",
-          "firstKey": "2014-34",
-          "firstDate": "18/08/2014",
-          "lastKey": "2014-52",
-          "lastDate": "22/12/2014",
-          "weeks": 19,
-          "peak": 2,
-          "peakKey": "2014-39",
-          "peakDate": "22/09/2014"
-        },
-        {
-          "key": "des fleurs|tove lo",
-          "title": "Des fleurs (Quota fr)",
-          "credit": "Tove Lo x Stromae",
-          "firstKey": "2026-28",
-          "firstDate": "06/07/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 20,
-          "peak": 4,
-          "peakKey": "2026-41",
-          "peakDate": "05/10/2026"
-        },
-        {
-          "key": "2 die 4|tove lo",
-          "title": "2 die 4",
-          "credit": "Tove Lo",
-          "firstKey": "2022-53",
-          "firstDate": "02/01/2023",
-          "lastKey": "2023-10",
-          "lastDate": "06/03/2023",
-          "weeks": 11,
-          "peak": 33,
-          "peakKey": "2023-08",
-          "peakDate": "20/02/2023"
-        },
-        {
-          "key": "cool girl|tove lo",
-          "title": "Cool girl",
-          "credit": "Tove Lo",
-          "firstKey": "2016-52",
-          "firstDate": "26/12/2016",
-          "lastKey": "2017-03",
-          "lastDate": "16/01/2017",
-          "weeks": 3,
-          "peak": 53,
-          "peakKey": "2017-03",
-          "peakDate": "16/01/2017"
-        }
-      ],
-      "trackCount": 4,
-      "totalWeeks": 53,
-      "bestPeak": 2,
-      "firstYear": 2014,
-      "lastYear": 2026,
-      "firstKey": "2014-34",
-      "firstDate": "18/08/2014",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "jonatan cerrada",
@@ -79575,6 +79588,73 @@
       "lastDate": "19/03/2001"
     },
     {
+      "id": "bormin",
+      "name": "Bormin'",
+      "tracks": [
+        {
+          "key": "break your heart|bormin",
+          "title": "Break your heart",
+          "credit": "Bormin'",
+          "firstKey": "2025-20",
+          "firstDate": "12/05/2025",
+          "lastKey": "2025-37",
+          "lastDate": "08/09/2025",
+          "weeks": 18,
+          "peak": 6,
+          "peakKey": "2025-26",
+          "peakDate": "23/06/2025"
+        },
+        {
+          "key": "pumped up kicks|bormin",
+          "title": "Pumped up kicks",
+          "credit": "Bormin'",
+          "firstKey": "2026-41",
+          "firstDate": "05/10/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 8,
+          "peak": 6,
+          "peakKey": "2026-47",
+          "peakDate": "16/11/2026"
+        },
+        {
+          "key": "cry for you|bormin",
+          "title": "Cry for you",
+          "credit": "Bormin'",
+          "firstKey": "2025-46",
+          "firstDate": "10/11/2025",
+          "lastKey": "2026-05",
+          "lastDate": "26/01/2026",
+          "weeks": 13,
+          "peak": 19,
+          "peakKey": "2026-02",
+          "peakDate": "05/01/2026"
+        },
+        {
+          "key": "night day|bormin",
+          "title": "Night & day",
+          "credit": "Bormin'",
+          "firstKey": "2017-04",
+          "firstDate": "23/01/2017",
+          "lastKey": "2017-04",
+          "lastDate": "23/01/2017",
+          "weeks": 1,
+          "peak": 54,
+          "peakKey": "2017-04",
+          "peakDate": "23/01/2017"
+        }
+      ],
+      "trackCount": 4,
+      "totalWeeks": 40,
+      "bestPeak": 6,
+      "firstYear": 2017,
+      "lastYear": 2026,
+      "firstKey": "2017-04",
+      "firstDate": "23/01/2017",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "jay z",
       "name": "Jay-Z",
       "tracks": [
@@ -79707,73 +79787,6 @@
       "firstDate": "21/10/2019",
       "lastKey": "2022-25",
       "lastDate": "20/06/2022"
-    },
-    {
-      "id": "bormin",
-      "name": "Bormin'",
-      "tracks": [
-        {
-          "key": "break your heart|bormin",
-          "title": "Break your heart",
-          "credit": "Bormin'",
-          "firstKey": "2025-20",
-          "firstDate": "12/05/2025",
-          "lastKey": "2025-37",
-          "lastDate": "08/09/2025",
-          "weeks": 18,
-          "peak": 6,
-          "peakKey": "2025-26",
-          "peakDate": "23/06/2025"
-        },
-        {
-          "key": "pumped up kicks|bormin",
-          "title": "Pumped up kicks",
-          "credit": "Bormin'",
-          "firstKey": "2026-41",
-          "firstDate": "05/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 7,
-          "peak": 6,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        },
-        {
-          "key": "cry for you|bormin",
-          "title": "Cry for you",
-          "credit": "Bormin'",
-          "firstKey": "2025-46",
-          "firstDate": "10/11/2025",
-          "lastKey": "2026-05",
-          "lastDate": "26/01/2026",
-          "weeks": 13,
-          "peak": 19,
-          "peakKey": "2026-02",
-          "peakDate": "05/01/2026"
-        },
-        {
-          "key": "night day|bormin",
-          "title": "Night & day",
-          "credit": "Bormin'",
-          "firstKey": "2017-04",
-          "firstDate": "23/01/2017",
-          "lastKey": "2017-04",
-          "lastDate": "23/01/2017",
-          "weeks": 1,
-          "peak": 54,
-          "peakKey": "2017-04",
-          "peakDate": "23/01/2017"
-        }
-      ],
-      "trackCount": 4,
-      "totalWeeks": 39,
-      "bestPeak": 6,
-      "firstYear": 2017,
-      "lastYear": 2026,
-      "firstKey": "2017-04",
-      "firstDate": "23/01/2017",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "ac",
@@ -80647,6 +80660,73 @@
       "lastDate": "31/05/1999"
     },
     {
+      "id": "tate mcrae",
+      "name": "Tate McRae",
+      "tracks": [
+        {
+          "key": "greedy|tate mcrae",
+          "title": "Greedy",
+          "credit": "Tate McRae",
+          "firstKey": "2023-42",
+          "firstDate": "16/10/2023",
+          "lastKey": "2024-17",
+          "lastDate": "22/04/2024",
+          "weeks": 29,
+          "peak": 2,
+          "peakKey": "2023-46",
+          "peakDate": "13/11/2023"
+        },
+        {
+          "key": "housewife|tate mcrae",
+          "title": "Housewife",
+          "credit": "Tate McRae",
+          "firstKey": "2026-46",
+          "firstDate": "09/11/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 3,
+          "peak": 20,
+          "peakKey": "2026-47",
+          "peakDate": "16/11/2026"
+        },
+        {
+          "key": "sports car|tate mcrae",
+          "title": "Sports car",
+          "credit": "Tate McRae",
+          "firstKey": "2025-12",
+          "firstDate": "17/03/2025",
+          "lastKey": "2025-12",
+          "lastDate": "17/03/2025",
+          "weeks": 1,
+          "peak": 55,
+          "peakKey": "2025-12",
+          "peakDate": "17/03/2025"
+        },
+        {
+          "key": "you broke me first|tate mcrae",
+          "title": "You broke me first",
+          "credit": "Tate McRae",
+          "firstKey": "2021-03",
+          "firstDate": "18/01/2021",
+          "lastKey": "2021-03",
+          "lastDate": "18/01/2021",
+          "weeks": 1,
+          "peak": 57,
+          "peakKey": "2021-03",
+          "peakDate": "18/01/2021"
+        }
+      ],
+      "trackCount": 4,
+      "totalWeeks": 34,
+      "bestPeak": 2,
+      "firstYear": 2021,
+      "lastYear": 2026,
+      "firstKey": "2021-03",
+      "firstDate": "18/01/2021",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "sydney youngblood",
       "name": "Sydney Youngblood",
       "tracks": [
@@ -80913,73 +80993,6 @@
       "firstDate": "18/10/2010",
       "lastKey": "2011-35",
       "lastDate": "29/08/2011"
-    },
-    {
-      "id": "tate mcrae",
-      "name": "Tate McRae",
-      "tracks": [
-        {
-          "key": "greedy|tate mcrae",
-          "title": "Greedy",
-          "credit": "Tate McRae",
-          "firstKey": "2023-42",
-          "firstDate": "16/10/2023",
-          "lastKey": "2024-17",
-          "lastDate": "22/04/2024",
-          "weeks": 29,
-          "peak": 2,
-          "peakKey": "2023-46",
-          "peakDate": "13/11/2023"
-        },
-        {
-          "key": "housewife|tate mcrae",
-          "title": "Housewife",
-          "credit": "Tate McRae",
-          "firstKey": "2026-46",
-          "firstDate": "09/11/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 2,
-          "peak": 20,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        },
-        {
-          "key": "sports car|tate mcrae",
-          "title": "Sports car",
-          "credit": "Tate McRae",
-          "firstKey": "2025-12",
-          "firstDate": "17/03/2025",
-          "lastKey": "2025-12",
-          "lastDate": "17/03/2025",
-          "weeks": 1,
-          "peak": 55,
-          "peakKey": "2025-12",
-          "peakDate": "17/03/2025"
-        },
-        {
-          "key": "you broke me first|tate mcrae",
-          "title": "You broke me first",
-          "credit": "Tate McRae",
-          "firstKey": "2021-03",
-          "firstDate": "18/01/2021",
-          "lastKey": "2021-03",
-          "lastDate": "18/01/2021",
-          "weeks": 1,
-          "peak": 57,
-          "peakKey": "2021-03",
-          "peakDate": "18/01/2021"
-        }
-      ],
-      "trackCount": 4,
-      "totalWeeks": 33,
-      "bestPeak": 2,
-      "firstYear": 2021,
-      "lastYear": 2026,
-      "firstKey": "2021-03",
-      "firstDate": "18/01/2021",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "talk talk",
@@ -84940,6 +84953,60 @@
       "lastDate": "20/03/2006"
     },
     {
+      "id": "mauvais djo",
+      "name": "Mauvais djo",
+      "tracks": [
+        {
+          "key": "maladie|mauvais djo",
+          "title": "Maladie",
+          "credit": "Mauvais djo",
+          "firstKey": "2026-25",
+          "firstDate": "15/06/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 24,
+          "peak": 3,
+          "peakKey": "2026-39",
+          "peakDate": "21/09/2026"
+        },
+        {
+          "key": "pile|mauvais djo",
+          "title": "Pile",
+          "credit": "Mauvais djo",
+          "firstKey": "2026-23",
+          "firstDate": "01/06/2026",
+          "lastKey": "2026-45",
+          "lastDate": "02/11/2026",
+          "weeks": 23,
+          "peak": 3,
+          "peakKey": "2026-26",
+          "peakDate": "22/06/2026"
+        },
+        {
+          "key": "wagyu|mauvais djo",
+          "title": "Wagyu",
+          "credit": "Mauvais Djo",
+          "firstKey": "2026-37",
+          "firstDate": "07/09/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 12,
+          "peak": 15,
+          "peakKey": "2026-46",
+          "peakDate": "09/11/2026"
+        }
+      ],
+      "trackCount": 3,
+      "totalWeeks": 59,
+      "bestPeak": 3,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-23",
+      "firstDate": "01/06/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "tiziano ferro",
       "name": "Tiziano Ferro",
       "tracks": [
@@ -85370,60 +85437,6 @@
       "firstDate": "14/12/1986",
       "lastKey": "2012-05",
       "lastDate": "30/01/2012"
-    },
-    {
-      "id": "mauvais djo",
-      "name": "Mauvais djo",
-      "tracks": [
-        {
-          "key": "maladie|mauvais djo",
-          "title": "Maladie",
-          "credit": "Mauvais djo",
-          "firstKey": "2026-25",
-          "firstDate": "15/06/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 23,
-          "peak": 3,
-          "peakKey": "2026-39",
-          "peakDate": "21/09/2026"
-        },
-        {
-          "key": "pile|mauvais djo",
-          "title": "Pile",
-          "credit": "Mauvais djo",
-          "firstKey": "2026-23",
-          "firstDate": "01/06/2026",
-          "lastKey": "2026-45",
-          "lastDate": "02/11/2026",
-          "weeks": 23,
-          "peak": 3,
-          "peakKey": "2026-26",
-          "peakDate": "22/06/2026"
-        },
-        {
-          "key": "wagyu|mauvais djo",
-          "title": "Wagyu",
-          "credit": "Mauvais Djo",
-          "firstKey": "2026-37",
-          "firstDate": "07/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 11,
-          "peak": 15,
-          "peakKey": "2026-46",
-          "peakDate": "09/11/2026"
-        }
-      ],
-      "trackCount": 3,
-      "totalWeeks": 57,
-      "bestPeak": 3,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-23",
-      "firstDate": "01/06/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "mad house",
@@ -86938,6 +86951,60 @@
       "lastDate": "12/10/1986"
     },
     {
+      "id": "bouss",
+      "name": "Bouss",
+      "tracks": [
+        {
+          "key": "biff pas d love|bouss",
+          "title": "Biff pas d'love",
+          "credit": "Bouss",
+          "firstKey": "2025-40",
+          "firstDate": "29/09/2025",
+          "lastKey": "2026-05",
+          "lastDate": "26/01/2026",
+          "weeks": 19,
+          "peak": 34,
+          "peakKey": "2026-02",
+          "peakDate": "05/01/2026"
+        },
+        {
+          "key": "ca parle mal|bouss",
+          "title": "Ca parle mal",
+          "credit": "Bouss",
+          "firstKey": "2024-39",
+          "firstDate": "23/09/2024",
+          "lastKey": "2025-09",
+          "lastDate": "24/02/2025",
+          "weeks": 22,
+          "peak": 49,
+          "peakKey": "2024-42",
+          "peakDate": "14/10/2024"
+        },
+        {
+          "key": "cote a la hausse|bouss",
+          "title": "Cote a la hausse",
+          "credit": "Bouss",
+          "firstKey": "2026-39",
+          "firstDate": "21/09/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 10,
+          "peak": 50,
+          "peakKey": "2026-41",
+          "peakDate": "05/10/2026"
+        }
+      ],
+      "trackCount": 3,
+      "totalWeeks": 51,
+      "bestPeak": 34,
+      "firstYear": 2024,
+      "lastYear": 2026,
+      "firstKey": "2024-39",
+      "firstDate": "23/09/2024",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "jean pascal",
       "name": "Jean-Pascal",
       "tracks": [
@@ -87206,60 +87273,6 @@
       "firstDate": "26/04/1987",
       "lastKey": "1990-32",
       "lastDate": "12/08/1990"
-    },
-    {
-      "id": "bouss",
-      "name": "Bouss",
-      "tracks": [
-        {
-          "key": "biff pas d love|bouss",
-          "title": "Biff pas d'love",
-          "credit": "Bouss",
-          "firstKey": "2025-40",
-          "firstDate": "29/09/2025",
-          "lastKey": "2026-05",
-          "lastDate": "26/01/2026",
-          "weeks": 19,
-          "peak": 34,
-          "peakKey": "2026-02",
-          "peakDate": "05/01/2026"
-        },
-        {
-          "key": "ca parle mal|bouss",
-          "title": "Ca parle mal",
-          "credit": "Bouss",
-          "firstKey": "2024-39",
-          "firstDate": "23/09/2024",
-          "lastKey": "2025-09",
-          "lastDate": "24/02/2025",
-          "weeks": 22,
-          "peak": 49,
-          "peakKey": "2024-42",
-          "peakDate": "14/10/2024"
-        },
-        {
-          "key": "cote a la hausse|bouss",
-          "title": "Cote a la hausse",
-          "credit": "Bouss",
-          "firstKey": "2026-39",
-          "firstDate": "21/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 9,
-          "peak": 50,
-          "peakKey": "2026-41",
-          "peakDate": "05/10/2026"
-        }
-      ],
-      "trackCount": 3,
-      "totalWeeks": 50,
-      "bestPeak": 34,
-      "firstYear": 2024,
-      "lastYear": 2026,
-      "firstKey": "2024-39",
-      "firstDate": "23/09/2024",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "glenn medeiros",
@@ -95578,6 +95591,60 @@
       "lastDate": "06/11/2017"
     },
     {
+      "id": "ronisia",
+      "name": "Ronisia",
+      "tracks": [
+        {
+          "key": "melodie|ronisia",
+          "title": "Mélodie (Tatami)",
+          "credit": "Ronisia",
+          "firstKey": "2022-06",
+          "firstDate": "07/02/2022",
+          "lastKey": "2022-13",
+          "lastDate": "28/03/2022",
+          "weeks": 8,
+          "peak": 38,
+          "peakKey": "2022-12",
+          "peakDate": "21/03/2022"
+        },
+        {
+          "key": "cuenta|ronisia",
+          "title": "Cuenta",
+          "credit": "Ronisia feat. Meryl & Shay",
+          "firstKey": "2026-42",
+          "firstDate": "12/10/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 5,
+          "peak": 43,
+          "peakKey": "2026-46",
+          "peakDate": "09/11/2026"
+        },
+        {
+          "key": "solide|ronisia",
+          "title": "Solide",
+          "credit": "Ronisia",
+          "firstKey": "2025-53",
+          "firstDate": "29/12/2025",
+          "lastKey": "2026-10",
+          "lastDate": "02/03/2026",
+          "weeks": 10,
+          "peak": 45,
+          "peakKey": "2026-05",
+          "peakDate": "26/01/2026"
+        }
+      ],
+      "trackCount": 3,
+      "totalWeeks": 23,
+      "bestPeak": 38,
+      "firstYear": 2022,
+      "lastYear": 2026,
+      "firstKey": "2022-06",
+      "firstDate": "07/02/2022",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "sinclair",
       "name": "Sinclair",
       "tracks": [
@@ -95738,60 +95805,6 @@
       "firstDate": "09/12/1996",
       "lastKey": "2009-21",
       "lastDate": "18/05/2009"
-    },
-    {
-      "id": "ronisia",
-      "name": "Ronisia",
-      "tracks": [
-        {
-          "key": "melodie|ronisia",
-          "title": "Mélodie (Tatami)",
-          "credit": "Ronisia",
-          "firstKey": "2022-06",
-          "firstDate": "07/02/2022",
-          "lastKey": "2022-13",
-          "lastDate": "28/03/2022",
-          "weeks": 8,
-          "peak": 38,
-          "peakKey": "2022-12",
-          "peakDate": "21/03/2022"
-        },
-        {
-          "key": "cuenta|ronisia",
-          "title": "Cuenta",
-          "credit": "Ronisia feat. Meryl & Shay",
-          "firstKey": "2026-42",
-          "firstDate": "12/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 4,
-          "peak": 43,
-          "peakKey": "2026-46",
-          "peakDate": "09/11/2026"
-        },
-        {
-          "key": "solide|ronisia",
-          "title": "Solide",
-          "credit": "Ronisia",
-          "firstKey": "2025-53",
-          "firstDate": "29/12/2025",
-          "lastKey": "2026-10",
-          "lastDate": "02/03/2026",
-          "weeks": 10,
-          "peak": 45,
-          "peakKey": "2026-05",
-          "peakDate": "26/01/2026"
-        }
-      ],
-      "trackCount": 3,
-      "totalWeeks": 22,
-      "bestPeak": 38,
-      "firstYear": 2022,
-      "lastYear": 2026,
-      "firstKey": "2022-06",
-      "firstDate": "07/02/2022",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "beenie man",
@@ -101109,6 +101122,47 @@
       "lastDate": "30/01/2006"
     },
     {
+      "id": "katseye",
+      "name": "Katseye",
+      "tracks": [
+        {
+          "key": "gabriela|katseye",
+          "title": "Gabriela",
+          "credit": "Katseye",
+          "firstKey": "2025-41",
+          "firstDate": "06/10/2025",
+          "lastKey": "2026-18",
+          "lastDate": "27/04/2026",
+          "weeks": 31,
+          "peak": 1,
+          "peakKey": "2025-49",
+          "peakDate": "01/12/2025"
+        },
+        {
+          "key": "animal|katseye",
+          "title": "Animal",
+          "credit": "Katseye",
+          "firstKey": "2026-37",
+          "firstDate": "07/09/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 12,
+          "peak": 4,
+          "peakKey": "2026-42",
+          "peakDate": "12/10/2026"
+        }
+      ],
+      "trackCount": 2,
+      "totalWeeks": 43,
+      "bestPeak": 1,
+      "firstYear": 2025,
+      "lastYear": 2026,
+      "firstKey": "2025-41",
+      "firstDate": "06/10/2025",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "charles and eddie",
       "name": "Charles & Eddie",
       "tracks": [
@@ -101681,47 +101735,6 @@
       "firstDate": "15/12/2003",
       "lastKey": "2004-40",
       "lastDate": "27/09/2004"
-    },
-    {
-      "id": "katseye",
-      "name": "Katseye",
-      "tracks": [
-        {
-          "key": "gabriela|katseye",
-          "title": "Gabriela",
-          "credit": "Katseye",
-          "firstKey": "2025-41",
-          "firstDate": "06/10/2025",
-          "lastKey": "2026-18",
-          "lastDate": "27/04/2026",
-          "weeks": 31,
-          "peak": 1,
-          "peakKey": "2025-49",
-          "peakDate": "01/12/2025"
-        },
-        {
-          "key": "animal|katseye",
-          "title": "Animal",
-          "credit": "Katseye",
-          "firstKey": "2026-37",
-          "firstDate": "07/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 11,
-          "peak": 4,
-          "peakKey": "2026-42",
-          "peakDate": "12/10/2026"
-        }
-      ],
-      "trackCount": 2,
-      "totalWeeks": 42,
-      "bestPeak": 1,
-      "firstYear": 2025,
-      "lastYear": 2026,
-      "firstKey": "2025-41",
-      "firstDate": "06/10/2025",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "koxie",
@@ -105865,6 +105878,47 @@
       "lastDate": "07/06/2004"
     },
     {
+      "id": "oria",
+      "name": "Oria",
+      "tracks": [
+        {
+          "key": "soiree mondaine|oria",
+          "title": "Soiree mondaine",
+          "credit": "Oria",
+          "firstKey": "2026-11",
+          "firstDate": "09/03/2026",
+          "lastKey": "2026-41",
+          "lastDate": "05/10/2026",
+          "weeks": 31,
+          "peak": 9,
+          "peakKey": "2026-22",
+          "peakDate": "25/05/2026"
+        },
+        {
+          "key": "bella vita|oria",
+          "title": "Bella vita",
+          "credit": "Oria",
+          "firstKey": "2026-47",
+          "firstDate": "16/11/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 2,
+          "peak": 51,
+          "peakKey": "2026-47",
+          "peakDate": "16/11/2026"
+        }
+      ],
+      "trackCount": 2,
+      "totalWeeks": 33,
+      "bestPeak": 9,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-11",
+      "firstDate": "09/03/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "atc",
       "name": "ATC",
       "tracks": [
@@ -106027,6 +106081,47 @@
       "firstDate": "30/03/1998",
       "lastKey": "1999-53",
       "lastDate": "03/01/2000"
+    },
+    {
+      "id": "leto",
+      "name": "Leto",
+      "tracks": [
+        {
+          "key": "pineapple|leto",
+          "title": "Pineapple",
+          "credit": "Leto",
+          "firstKey": "2026-18",
+          "firstDate": "27/04/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 31,
+          "peak": 20,
+          "peakKey": "2026-46",
+          "peakDate": "09/11/2026"
+        },
+        {
+          "key": "mapessa|leto",
+          "title": "Mapessa",
+          "credit": "Leto feat. Tiakola",
+          "firstKey": "2021-40",
+          "firstDate": "04/10/2021",
+          "lastKey": "2021-42",
+          "lastDate": "18/10/2021",
+          "weeks": 2,
+          "peak": 52,
+          "peakKey": "2021-40",
+          "peakDate": "04/10/2021"
+        }
+      ],
+      "trackCount": 2,
+      "totalWeeks": 33,
+      "bestPeak": 20,
+      "firstYear": 2021,
+      "lastYear": 2026,
+      "firstKey": "2021-40",
+      "firstDate": "04/10/2021",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "blondie",
@@ -106357,47 +106452,6 @@
       "lastDate": "01/03/2004"
     },
     {
-      "id": "oria",
-      "name": "Oria",
-      "tracks": [
-        {
-          "key": "soiree mondaine|oria",
-          "title": "Soiree mondaine",
-          "credit": "Oria",
-          "firstKey": "2026-11",
-          "firstDate": "09/03/2026",
-          "lastKey": "2026-41",
-          "lastDate": "05/10/2026",
-          "weeks": 31,
-          "peak": 9,
-          "peakKey": "2026-22",
-          "peakDate": "25/05/2026"
-        },
-        {
-          "key": "bella vita|oria",
-          "title": "Bella vita",
-          "credit": "Oria",
-          "firstKey": "2026-47",
-          "firstDate": "16/11/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 1,
-          "peak": 51,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        }
-      ],
-      "trackCount": 2,
-      "totalWeeks": 32,
-      "bestPeak": 9,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-11",
-      "firstDate": "09/03/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
-    },
-    {
       "id": "gabrielle",
       "name": "Gabrielle",
       "tracks": [
@@ -106601,47 +106655,6 @@
       "firstDate": "20/09/1999",
       "lastKey": "2000-52",
       "lastDate": "25/12/2000"
-    },
-    {
-      "id": "leto",
-      "name": "Leto",
-      "tracks": [
-        {
-          "key": "pineapple|leto",
-          "title": "Pineapple",
-          "credit": "Leto",
-          "firstKey": "2026-18",
-          "firstDate": "27/04/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 30,
-          "peak": 20,
-          "peakKey": "2026-46",
-          "peakDate": "09/11/2026"
-        },
-        {
-          "key": "mapessa|leto",
-          "title": "Mapessa",
-          "credit": "Leto feat. Tiakola",
-          "firstKey": "2021-40",
-          "firstDate": "04/10/2021",
-          "lastKey": "2021-42",
-          "lastDate": "18/10/2021",
-          "weeks": 2,
-          "peak": 52,
-          "peakKey": "2021-40",
-          "peakDate": "04/10/2021"
-        }
-      ],
-      "trackCount": 2,
-      "totalWeeks": 32,
-      "bestPeak": 20,
-      "firstYear": 2021,
-      "lastYear": 2026,
-      "firstKey": "2021-40",
-      "firstDate": "04/10/2021",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "shaby",
@@ -108448,6 +108461,47 @@
       "lastDate": "01/01/2001"
     },
     {
+      "id": "timal",
+      "name": "Timal",
+      "tracks": [
+        {
+          "key": "sicario|timal",
+          "title": "Sicario",
+          "credit": "Timal",
+          "firstKey": "2026-36",
+          "firstDate": "31/08/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 13,
+          "peak": 21,
+          "peakKey": "2026-46",
+          "peakDate": "09/11/2026"
+        },
+        {
+          "key": "filtre|timal",
+          "title": "Filtré",
+          "credit": "Timal x Gazo",
+          "firstKey": "2022-08",
+          "firstDate": "21/02/2022",
+          "lastKey": "2022-25",
+          "lastDate": "20/06/2022",
+          "weeks": 17,
+          "peak": 36,
+          "peakKey": "2022-10",
+          "peakDate": "07/03/2022"
+        }
+      ],
+      "trackCount": 2,
+      "totalWeeks": 30,
+      "bestPeak": 21,
+      "firstYear": 2022,
+      "lastYear": 2026,
+      "firstKey": "2022-08",
+      "firstDate": "21/02/2022",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "tristan garner",
       "name": "Tristan Garner",
       "tracks": [
@@ -109143,47 +109197,6 @@
       "firstDate": "21/10/2002",
       "lastKey": "2005-26",
       "lastDate": "27/06/2005"
-    },
-    {
-      "id": "timal",
-      "name": "Timal",
-      "tracks": [
-        {
-          "key": "sicario|timal",
-          "title": "Sicario",
-          "credit": "Timal",
-          "firstKey": "2026-36",
-          "firstDate": "31/08/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 12,
-          "peak": 21,
-          "peakKey": "2026-46",
-          "peakDate": "09/11/2026"
-        },
-        {
-          "key": "filtre|timal",
-          "title": "Filtré",
-          "credit": "Timal x Gazo",
-          "firstKey": "2022-08",
-          "firstDate": "21/02/2022",
-          "lastKey": "2022-25",
-          "lastDate": "20/06/2022",
-          "weeks": 17,
-          "peak": 36,
-          "peakKey": "2022-10",
-          "peakDate": "07/03/2022"
-        }
-      ],
-      "trackCount": 2,
-      "totalWeeks": 29,
-      "bestPeak": 21,
-      "firstYear": 2022,
-      "lastYear": 2026,
-      "firstKey": "2022-08",
-      "firstDate": "21/02/2022",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "valerie dore",
@@ -116320,6 +116333,47 @@
       "lastDate": "20/01/2003"
     },
     {
+      "id": "tame impala",
+      "name": "Tame Impala",
+      "tracks": [
+        {
+          "key": "dracula|tame impala",
+          "title": "Dracula",
+          "credit": "Tame Impala",
+          "firstKey": "2026-14",
+          "firstDate": "30/03/2026",
+          "lastKey": "2026-19",
+          "lastDate": "04/05/2026",
+          "weeks": 6,
+          "peak": 2,
+          "peakKey": "2026-19",
+          "peakDate": "04/05/2026"
+        },
+        {
+          "key": "loser|tame impala",
+          "title": "Loser",
+          "credit": "Tame Impala",
+          "firstKey": "2026-37",
+          "firstDate": "07/09/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 12,
+          "peak": 7,
+          "peakKey": "2026-42",
+          "peakDate": "12/10/2026"
+        }
+      ],
+      "trackCount": 2,
+      "totalWeeks": 18,
+      "bestPeak": 2,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-14",
+      "firstDate": "30/03/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "blacko",
       "name": "Blacko",
       "tracks": [
@@ -116771,47 +116825,6 @@
       "lastDate": "24/03/2003"
     },
     {
-      "id": "tame impala",
-      "name": "Tame Impala",
-      "tracks": [
-        {
-          "key": "dracula|tame impala",
-          "title": "Dracula",
-          "credit": "Tame Impala",
-          "firstKey": "2026-14",
-          "firstDate": "30/03/2026",
-          "lastKey": "2026-19",
-          "lastDate": "04/05/2026",
-          "weeks": 6,
-          "peak": 2,
-          "peakKey": "2026-19",
-          "peakDate": "04/05/2026"
-        },
-        {
-          "key": "loser|tame impala",
-          "title": "Loser",
-          "credit": "Tame Impala",
-          "firstKey": "2026-37",
-          "firstDate": "07/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 11,
-          "peak": 7,
-          "peakKey": "2026-42",
-          "peakDate": "12/10/2026"
-        }
-      ],
-      "trackCount": 2,
-      "totalWeeks": 17,
-      "bestPeak": 2,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-14",
-      "firstDate": "30/03/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
-    },
-    {
       "id": "maude",
       "name": "Maude",
       "tracks": [
@@ -117056,6 +117069,47 @@
       "firstDate": "29/08/1994",
       "lastKey": "1995-06",
       "lastDate": "06/02/1995"
+    },
+    {
+      "id": "jok air",
+      "name": "Jok'Air",
+      "tracks": [
+        {
+          "key": "noumea|jok air",
+          "title": "Noumea",
+          "credit": "Jok'Air feat. Linema",
+          "firstKey": "2026-42",
+          "firstDate": "12/10/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 7,
+          "peak": 15,
+          "peakKey": "2026-43",
+          "peakDate": "19/10/2026"
+        },
+        {
+          "key": "elles ont trop joue avec mon coeur|jok air",
+          "title": "Elles ont trop joué avec mon coeur",
+          "credit": "Jok'Air",
+          "firstKey": "2021-06",
+          "firstDate": "08/02/2021",
+          "lastKey": "2021-17",
+          "lastDate": "26/04/2021",
+          "weeks": 10,
+          "peak": 49,
+          "peakKey": "2021-08",
+          "peakDate": "22/02/2021"
+        }
+      ],
+      "trackCount": 2,
+      "totalWeeks": 17,
+      "bestPeak": 15,
+      "firstYear": 2021,
+      "lastYear": 2026,
+      "firstKey": "2021-06",
+      "firstDate": "08/02/2021",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "joyce jonathan",
@@ -117589,47 +117643,6 @@
       "firstDate": "18/08/2003",
       "lastKey": "2006-29",
       "lastDate": "17/07/2006"
-    },
-    {
-      "id": "jok air",
-      "name": "Jok'Air",
-      "tracks": [
-        {
-          "key": "noumea|jok air",
-          "title": "Noumea",
-          "credit": "Jok'Air feat. Linema",
-          "firstKey": "2026-42",
-          "firstDate": "12/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 6,
-          "peak": 15,
-          "peakKey": "2026-43",
-          "peakDate": "19/10/2026"
-        },
-        {
-          "key": "elles ont trop joue avec mon coeur|jok air",
-          "title": "Elles ont trop joué avec mon coeur",
-          "credit": "Jok'Air",
-          "firstKey": "2021-06",
-          "firstDate": "08/02/2021",
-          "lastKey": "2021-17",
-          "lastDate": "26/04/2021",
-          "weeks": 10,
-          "peak": 49,
-          "peakKey": "2021-08",
-          "peakDate": "22/02/2021"
-        }
-      ],
-      "trackCount": 2,
-      "totalWeeks": 16,
-      "bestPeak": 15,
-      "firstYear": 2021,
-      "lastYear": 2026,
-      "firstKey": "2021-06",
-      "firstDate": "08/02/2021",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "ozuna",
@@ -122796,6 +122809,47 @@
       "firstDate": "07/05/2012",
       "lastKey": "2014-16",
       "lastDate": "14/04/2014"
+    },
+    {
+      "id": "sienna spiro",
+      "name": "Sienna Spiro",
+      "tracks": [
+        {
+          "key": "great expectation|sienna spiro",
+          "title": "Great expectation",
+          "credit": "Sienna Spiro",
+          "firstKey": "2026-48",
+          "firstDate": "23/11/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 1,
+          "peak": 43,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
+        },
+        {
+          "key": "die on this hill|sienna spiro",
+          "title": "Die on this hill",
+          "credit": "Sienna Spiro",
+          "firstKey": "2025-53",
+          "firstDate": "29/12/2025",
+          "lastKey": "2026-01",
+          "lastDate": "29/12/2025",
+          "weeks": 2,
+          "peak": 56,
+          "peakKey": "2025-53",
+          "peakDate": "29/12/2025"
+        }
+      ],
+      "trackCount": 2,
+      "totalWeeks": 3,
+      "bestPeak": 43,
+      "firstYear": 2025,
+      "lastYear": 2026,
+      "firstKey": "2025-53",
+      "firstDate": "29/12/2025",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "le 3eme oeil",
@@ -130007,6 +130061,34 @@
       "lastDate": "09/09/2002"
     },
     {
+      "id": "shakira and burna boy",
+      "name": "Shakira & Burna Boy",
+      "tracks": [
+        {
+          "key": "dai dai|shakira and burna boy",
+          "title": "Dai dai",
+          "credit": "Shakira & Burna Boy",
+          "firstKey": "2026-22",
+          "firstDate": "25/05/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 27,
+          "peak": 1,
+          "peakKey": "2026-26",
+          "peakDate": "22/06/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 27,
+      "bestPeak": 1,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-22",
+      "firstDate": "25/05/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "hermes house band and dj otzi",
       "name": "Hermes House Band & DJ Ötzi",
       "tracks": [
@@ -130201,6 +130283,34 @@
       "firstDate": "28/07/2008",
       "lastKey": "2009-06",
       "lastDate": "02/02/2009"
+    },
+    {
+      "id": "temper city",
+      "name": "Temper City",
+      "tracks": [
+        {
+          "key": "self aware|temper city",
+          "title": "Self aware",
+          "credit": "Temper City",
+          "firstKey": "2026-22",
+          "firstDate": "25/05/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 27,
+          "peak": 3,
+          "peakKey": "2026-30",
+          "peakDate": "20/07/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 27,
+      "bestPeak": 3,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-22",
+      "firstDate": "25/05/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "tina arena and marc anthony",
@@ -130567,6 +130677,34 @@
       "lastDate": "11/09/2006"
     },
     {
+      "id": "aya nakamura and la rvfleuze",
+      "name": "Aya Nakamura & La Rvfleuze",
+      "tracks": [
+        {
+          "key": "sexy nana|aya nakamura and la rvfleuze",
+          "title": "Sexy nana",
+          "credit": "Aya Nakamura & La Rvfleuze",
+          "firstKey": "2026-22",
+          "firstDate": "25/05/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 27,
+          "peak": 24,
+          "peakKey": "2026-44",
+          "peakDate": "26/10/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 27,
+      "bestPeak": 24,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-22",
+      "firstDate": "25/05/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "the pretenders",
       "name": "The Pretenders",
       "tracks": [
@@ -130875,34 +131013,6 @@
       "lastDate": "05/05/1985"
     },
     {
-      "id": "shakira and burna boy",
-      "name": "Shakira & Burna Boy",
-      "tracks": [
-        {
-          "key": "dai dai|shakira and burna boy",
-          "title": "Dai dai",
-          "credit": "Shakira & Burna Boy",
-          "firstKey": "2026-22",
-          "firstDate": "25/05/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 26,
-          "peak": 1,
-          "peakKey": "2026-26",
-          "peakDate": "22/06/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 26,
-      "bestPeak": 1,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-22",
-      "firstDate": "25/05/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
-    },
-    {
       "id": "tame impala and jennie",
       "name": "Tame Impala & JENNIE",
       "tracks": [
@@ -130957,34 +131067,6 @@
       "firstDate": "30/05/1994",
       "lastKey": "1994-48",
       "lastDate": "28/11/1994"
-    },
-    {
-      "id": "temper city",
-      "name": "Temper City",
-      "tracks": [
-        {
-          "key": "self aware|temper city",
-          "title": "Self aware",
-          "credit": "Temper City",
-          "firstKey": "2026-22",
-          "firstDate": "25/05/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 26,
-          "peak": 3,
-          "peakKey": "2026-30",
-          "peakDate": "20/07/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 26,
-      "bestPeak": 3,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-22",
-      "firstDate": "25/05/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "holly dolly",
@@ -131573,34 +131655,6 @@
       "firstDate": "02/03/1998",
       "lastKey": "1998-36",
       "lastDate": "31/08/1998"
-    },
-    {
-      "id": "aya nakamura and la rvfleuze",
-      "name": "Aya Nakamura & La Rvfleuze",
-      "tracks": [
-        {
-          "key": "sexy nana|aya nakamura and la rvfleuze",
-          "title": "Sexy nana",
-          "credit": "Aya Nakamura & La Rvfleuze",
-          "firstKey": "2026-22",
-          "firstDate": "25/05/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 26,
-          "peak": 24,
-          "peakKey": "2026-44",
-          "peakDate": "26/10/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 26,
-      "bestPeak": 24,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-22",
-      "firstDate": "25/05/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "salome de bahia",
@@ -135579,6 +135633,34 @@
       "lastDate": "06/04/1998"
     },
     {
+      "id": "martin garrix and ed sheeran",
+      "name": "Martin Garrix & Ed Sheeran",
+      "tracks": [
+        {
+          "key": "repeat it|martin garrix and ed sheeran",
+          "title": "Repeat it",
+          "credit": "Martin Garrix & Ed Sheeran",
+          "firstKey": "2026-26",
+          "firstDate": "22/06/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 23,
+          "peak": 23,
+          "peakKey": "2026-36",
+          "peakDate": "31/08/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 23,
+      "bestPeak": 23,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-26",
+      "firstDate": "22/06/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "nigel and marvin",
       "name": "Nigel & Marvin",
       "tracks": [
@@ -137399,34 +137481,6 @@
       "lastDate": "20/12/2010"
     },
     {
-      "id": "martin garrix and ed sheeran",
-      "name": "Martin Garrix & Ed Sheeran",
-      "tracks": [
-        {
-          "key": "repeat it|martin garrix and ed sheeran",
-          "title": "Repeat it",
-          "credit": "Martin Garrix & Ed Sheeran",
-          "firstKey": "2026-26",
-          "firstDate": "22/06/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 22,
-          "peak": 23,
-          "peakKey": "2026-36",
-          "peakDate": "31/08/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 22,
-      "bestPeak": 23,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-26",
-      "firstDate": "22/06/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
-    },
-    {
       "id": "kid rock",
       "name": "Kid Rock",
       "tracks": [
@@ -137705,6 +137759,34 @@
       "firstDate": "22/12/2025",
       "lastKey": "2026-23",
       "lastDate": "01/06/2026"
+    },
+    {
+      "id": "adele castillon",
+      "name": "Adele Castillon",
+      "tracks": [
+        {
+          "key": "ete avec toi|adele castillon",
+          "title": "Ete avec toi",
+          "credit": "Adele Castillon",
+          "firstKey": "2026-28",
+          "firstDate": "06/07/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 21,
+          "peak": 1,
+          "peakKey": "2026-39",
+          "peakDate": "21/09/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 21,
+      "bestPeak": 1,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-28",
+      "firstDate": "06/07/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "marlene duval and phil barney",
@@ -139413,34 +139495,6 @@
       "firstDate": "17/05/1999",
       "lastKey": "1999-40",
       "lastDate": "04/10/1999"
-    },
-    {
-      "id": "adele castillon",
-      "name": "Adele Castillon",
-      "tracks": [
-        {
-          "key": "ete avec toi|adele castillon",
-          "title": "Ete avec toi",
-          "credit": "Adele Castillon",
-          "firstKey": "2026-28",
-          "firstDate": "06/07/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 20,
-          "peak": 1,
-          "peakKey": "2026-39",
-          "peakDate": "21/09/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 20,
-      "bestPeak": 1,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-28",
-      "firstDate": "06/07/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "charles d lewis",
@@ -141793,6 +141847,34 @@
       "firstDate": "28/01/2002",
       "lastKey": "2002-23",
       "lastDate": "03/06/2002"
+    },
+    {
+      "id": "manon lisa",
+      "name": "Manon Lisa",
+      "tracks": [
+        {
+          "key": "le petit pecheur|manon lisa",
+          "title": "Le petit pecheur",
+          "credit": "Manon Lisa",
+          "firstKey": "2026-30",
+          "firstDate": "20/07/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 19,
+          "peak": 5,
+          "peakKey": "2026-39",
+          "peakDate": "21/09/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 19,
+      "bestPeak": 5,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-30",
+      "firstDate": "20/07/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "rudimental",
@@ -144173,34 +144255,6 @@
       "firstDate": "13/08/2018",
       "lastKey": "2018-50",
       "lastDate": "10/12/2018"
-    },
-    {
-      "id": "manon lisa",
-      "name": "Manon Lisa",
-      "tracks": [
-        {
-          "key": "le petit pecheur|manon lisa",
-          "title": "Le petit pecheur",
-          "credit": "Manon Lisa",
-          "firstKey": "2026-30",
-          "firstDate": "20/07/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 18,
-          "peak": 5,
-          "peakKey": "2026-39",
-          "peakDate": "21/09/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 18,
-      "bestPeak": 5,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-30",
-      "firstDate": "20/07/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "mariah carey and boyz ii men",
@@ -156635,6 +156689,34 @@
       "lastDate": "16/03/2015"
     },
     {
+      "id": "mosimann and gaetan roussel",
+      "name": "Mosimann & Gaetan Roussel",
+      "tracks": [
+        {
+          "key": "soon|mosimann and gaetan roussel",
+          "title": "Soon",
+          "credit": "Mosimann & Gaetan Roussel",
+          "firstKey": "2026-36",
+          "firstDate": "31/08/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 13,
+          "peak": 6,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 13,
+      "bestPeak": 6,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-36",
+      "firstDate": "31/08/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "black m and soprano",
       "name": "Black M & Soprano",
       "tracks": [
@@ -159603,34 +159685,6 @@
       "lastDate": "03/12/2007"
     },
     {
-      "id": "mosimann and gaetan roussel",
-      "name": "Mosimann & Gaetan Roussel",
-      "tracks": [
-        {
-          "key": "soon|mosimann and gaetan roussel",
-          "title": "Soon",
-          "credit": "Mosimann & Gaetan Roussel",
-          "firstKey": "2026-36",
-          "firstDate": "31/08/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 12,
-          "peak": 8,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 12,
-      "bestPeak": 8,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-36",
-      "firstDate": "31/08/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
-    },
-    {
       "id": "tiesto and dzeko",
       "name": "Tiësto & Dzeko",
       "tracks": [
@@ -161255,6 +161309,34 @@
       "lastDate": "14/11/2005"
     },
     {
+      "id": "bello and dallas",
+      "name": "Bello&Dallas",
+      "tracks": [
+        {
+          "key": "seminaire|bello and dallas",
+          "title": "Seminaire",
+          "credit": "Bello&Dallas",
+          "firstKey": "2026-30",
+          "firstDate": "20/07/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 12,
+          "peak": 32,
+          "peakKey": "2026-47",
+          "peakDate": "16/11/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 12,
+      "bestPeak": 32,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-30",
+      "firstDate": "20/07/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "electro cypher",
       "name": "Electro Cypher",
       "tracks": [
@@ -162849,6 +162931,34 @@
       "firstDate": "29/11/1999",
       "lastKey": "2000-52",
       "lastDate": "25/12/2000"
+    },
+    {
+      "id": "estl",
+      "name": "ESTL",
+      "tracks": [
+        {
+          "key": "te rencontrer encore|estl",
+          "title": "Te rencontrer encore",
+          "credit": "ESTL",
+          "firstKey": "2026-38",
+          "firstDate": "14/09/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 11,
+          "peak": 1,
+          "peakKey": "2026-46",
+          "peakDate": "09/11/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 11,
+      "bestPeak": 1,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-38",
+      "firstDate": "14/09/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "merwan rim",
@@ -164475,34 +164585,6 @@
       "lastDate": "30/08/1987"
     },
     {
-      "id": "bello and dallas",
-      "name": "Bello&Dallas",
-      "tracks": [
-        {
-          "key": "seminaire|bello and dallas",
-          "title": "Seminaire",
-          "credit": "Bello&Dallas",
-          "firstKey": "2026-30",
-          "firstDate": "20/07/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 11,
-          "peak": 32,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 11,
-      "bestPeak": 32,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-30",
-      "firstDate": "20/07/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
-    },
-    {
       "id": "carine haddadou",
       "name": "Carine Haddadou",
       "tracks": [
@@ -166015,34 +166097,6 @@
       "lastDate": "25/08/2003"
     },
     {
-      "id": "estl",
-      "name": "ESTL",
-      "tracks": [
-        {
-          "key": "te rencontrer encore|estl",
-          "title": "Te rencontrer encore",
-          "credit": "ESTL",
-          "firstKey": "2026-38",
-          "firstDate": "14/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 10,
-          "peak": 1,
-          "peakKey": "2026-46",
-          "peakDate": "09/11/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 10,
-      "bestPeak": 1,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-38",
-      "firstDate": "14/09/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
-    },
-    {
       "id": "passengers",
       "name": "Passengers",
       "tracks": [
@@ -166153,6 +166207,34 @@
       "firstDate": "12/09/1994",
       "lastKey": "1994-46",
       "lastDate": "14/11/1994"
+    },
+    {
+      "id": "miley",
+      "name": "Miley",
+      "tracks": [
+        {
+          "key": "bass persuades|miley",
+          "title": "Bass persuades",
+          "credit": "Miley",
+          "firstKey": "2026-39",
+          "firstDate": "21/09/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 10,
+          "peak": 11,
+          "peakKey": "2026-47",
+          "peakDate": "16/11/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 10,
+      "bestPeak": 11,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-39",
+      "firstDate": "21/09/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "mon vier",
@@ -166405,6 +166487,34 @@
       "firstDate": "11/11/1984",
       "lastKey": "1985-02",
       "lastDate": "13/01/1985"
+    },
+    {
+      "id": "ben plg",
+      "name": "BEN plg",
+      "tracks": [
+        {
+          "key": "histoire sans fin|ben plg",
+          "title": "Histoire sans fin",
+          "credit": "BEN plg feat. MATHILDE",
+          "firstKey": "2026-39",
+          "firstDate": "21/09/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 10,
+          "peak": 18,
+          "peakKey": "2026-44",
+          "peakDate": "26/10/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 10,
+      "bestPeak": 18,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-39",
+      "firstDate": "21/09/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "chico rose",
@@ -169039,34 +169149,6 @@
       "lastDate": "11/04/2016"
     },
     {
-      "id": "miley",
-      "name": "Miley",
-      "tracks": [
-        {
-          "key": "bass persuades|miley",
-          "title": "Bass persuades",
-          "credit": "Miley",
-          "firstKey": "2026-39",
-          "firstDate": "21/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 9,
-          "peak": 11,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 9,
-      "bestPeak": 11,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-39",
-      "firstDate": "21/09/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
-    },
-    {
       "id": "gims and damso",
       "name": "Gims & Damso",
       "tracks": [
@@ -169317,34 +169399,6 @@
       "firstDate": "26/02/2018",
       "lastKey": "2018-17",
       "lastDate": "23/04/2018"
-    },
-    {
-      "id": "ben plg",
-      "name": "BEN plg",
-      "tracks": [
-        {
-          "key": "histoire sans fin|ben plg",
-          "title": "Histoire sans fin",
-          "credit": "BEN plg feat. MATHILDE",
-          "firstKey": "2026-39",
-          "firstDate": "21/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 9,
-          "peak": 18,
-          "peakKey": "2026-44",
-          "peakDate": "26/10/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 9,
-      "bestPeak": 18,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-39",
-      "firstDate": "21/09/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "icona pop",
@@ -169821,6 +169875,34 @@
       "firstDate": "04/07/2022",
       "lastKey": "2022-36",
       "lastDate": "05/09/2022"
+    },
+    {
+      "id": "vacra and la rvfleuze",
+      "name": "Vacra & La Rvfleuze",
+      "tracks": [
+        {
+          "key": "fille a papa|vacra and la rvfleuze",
+          "title": "Fille a papa",
+          "credit": "Vacra & La Rvfleuze",
+          "firstKey": "2026-40",
+          "firstDate": "28/09/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 9,
+          "peak": 28,
+          "peakKey": "2026-46",
+          "peakDate": "09/11/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 9,
+      "bestPeak": 28,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-40",
+      "firstDate": "28/09/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "kym mazelle",
@@ -171923,6 +172005,62 @@
       "lastDate": "04/11/2019"
     },
     {
+      "id": "ella langley",
+      "name": "Ella Langley",
+      "tracks": [
+        {
+          "key": "choosin texas|ella langley",
+          "title": "Choosin' Texas",
+          "credit": "Ella Langley",
+          "firstKey": "2026-41",
+          "firstDate": "05/10/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 8,
+          "peak": 12,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 8,
+      "bestPeak": 12,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-41",
+      "firstDate": "05/10/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
+      "id": "jenn ayache",
+      "name": "Jenn Ayache",
+      "tracks": [
+        {
+          "key": "about us|jenn ayache",
+          "title": "About us (Toi & moi)",
+          "credit": "Jenn Ayache",
+          "firstKey": "2026-41",
+          "firstDate": "05/10/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 8,
+          "peak": 12,
+          "peakKey": "2026-46",
+          "peakDate": "09/11/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 8,
+      "bestPeak": 12,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-41",
+      "firstDate": "05/10/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "willy deville",
       "name": "Willy DeVille",
       "tracks": [
@@ -172509,34 +172647,6 @@
       "firstDate": "04/04/2016",
       "lastKey": "2016-21",
       "lastDate": "23/05/2016"
-    },
-    {
-      "id": "vacra and la rvfleuze",
-      "name": "Vacra & La Rvfleuze",
-      "tracks": [
-        {
-          "key": "fille a papa|vacra and la rvfleuze",
-          "title": "Fille a papa",
-          "credit": "Vacra & La Rvfleuze",
-          "firstKey": "2026-40",
-          "firstDate": "28/09/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 8,
-          "peak": 28,
-          "peakKey": "2026-46",
-          "peakDate": "09/11/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 8,
-      "bestPeak": 28,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-40",
-      "firstDate": "28/09/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "b charme",
@@ -175395,34 +175505,6 @@
       "lastDate": "30/11/2015"
     },
     {
-      "id": "jenn ayache",
-      "name": "Jenn Ayache",
-      "tracks": [
-        {
-          "key": "about us|jenn ayache",
-          "title": "About us (Toi & moi)",
-          "credit": "Jenn Ayache",
-          "firstKey": "2026-41",
-          "firstDate": "05/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 7,
-          "peak": 12,
-          "peakKey": "2026-46",
-          "peakDate": "09/11/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 7,
-      "bestPeak": 12,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-41",
-      "firstDate": "05/10/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
-    },
-    {
       "id": "michael bolton and johnny hallyday",
       "name": "Michael Bolton & Johnny Hallyday",
       "tracks": [
@@ -175449,34 +175531,6 @@
       "firstDate": "23/09/1996",
       "lastKey": "1996-45",
       "lastDate": "04/11/1996"
-    },
-    {
-      "id": "ella langley",
-      "name": "Ella Langley",
-      "tracks": [
-        {
-          "key": "choosin texas|ella langley",
-          "title": "Choosin' Texas",
-          "credit": "Ella Langley",
-          "firstKey": "2026-41",
-          "firstDate": "05/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 7,
-          "peak": 14,
-          "peakKey": "2026-46",
-          "peakDate": "09/11/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 7,
-      "bestPeak": 14,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-41",
-      "firstDate": "05/10/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "shakira and beele",
@@ -179091,6 +179145,34 @@
       "lastDate": "16/02/2015"
     },
     {
+      "id": "teddybear",
+      "name": "TeddyBear",
+      "tracks": [
+        {
+          "key": "chaussures roses|teddybear",
+          "title": "Chaussures roses",
+          "credit": "TeddyBear",
+          "firstKey": "2026-41",
+          "firstDate": "05/10/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 6,
+          "peak": 15,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 6,
+      "bestPeak": 15,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-41",
+      "firstDate": "05/10/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "ahzee",
       "name": "Ahzee",
       "tracks": [
@@ -181947,6 +182029,34 @@
       "lastDate": "30/01/2012"
     },
     {
+      "id": "artbat and david guetta",
+      "name": "Artbat & David Guetta",
+      "tracks": [
+        {
+          "key": "somebody that i used to know|artbat and david guetta",
+          "title": "Somebody that I used to know (Artbat x David Guetta mix)",
+          "credit": "Artbat & David Guetta feat. Gotye & Kimbra",
+          "firstKey": "2026-44",
+          "firstDate": "26/10/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 5,
+          "peak": 8,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 5,
+      "bestPeak": 8,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-44",
+      "firstDate": "26/10/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "2 chainz",
       "name": "2 Chainz",
       "tracks": [
@@ -182029,6 +182139,34 @@
       "firstDate": "21/06/2021",
       "lastKey": "2021-29",
       "lastDate": "19/07/2021"
+    },
+    {
+      "id": "adela",
+      "name": "Adéla",
+      "tracks": [
+        {
+          "key": "ain t in la|adela",
+          "title": "Ain't in LA",
+          "credit": "Adéla",
+          "firstKey": "2026-44",
+          "firstDate": "26/10/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 5,
+          "peak": 19,
+          "peakKey": "2026-47",
+          "peakDate": "16/11/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 5,
+      "bestPeak": 19,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-44",
+      "firstDate": "26/10/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "evelyn thomas",
@@ -182841,34 +182979,6 @@
       "firstDate": "31/01/2022",
       "lastKey": "2022-12",
       "lastDate": "21/03/2022"
-    },
-    {
-      "id": "teddybear",
-      "name": "TeddyBear",
-      "tracks": [
-        {
-          "key": "chaussures roses|teddybear",
-          "title": "Chaussures roses",
-          "credit": "TeddyBear",
-          "firstKey": "2026-41",
-          "firstDate": "05/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 5,
-          "peak": 36,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 5,
-      "bestPeak": 36,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-41",
-      "firstDate": "05/10/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "la fiancee",
@@ -185669,62 +185779,6 @@
       "firstDate": "01/04/2013",
       "lastKey": "2013-17",
       "lastDate": "22/04/2013"
-    },
-    {
-      "id": "adela",
-      "name": "Adéla",
-      "tracks": [
-        {
-          "key": "ain t in la|adela",
-          "title": "Ain't in LA",
-          "credit": "Adéla",
-          "firstKey": "2026-44",
-          "firstDate": "26/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 4,
-          "peak": 19,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 4,
-      "bestPeak": 19,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-44",
-      "firstDate": "26/10/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
-    },
-    {
-      "id": "artbat and david guetta",
-      "name": "Artbat & David Guetta",
-      "tracks": [
-        {
-          "key": "somebody that i used to know|artbat and david guetta",
-          "title": "Somebody that I used to know (Artbat x David Guetta mix)",
-          "credit": "Artbat & David Guetta feat. Gotye & Kimbra",
-          "firstKey": "2026-44",
-          "firstDate": "26/10/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 4,
-          "peak": 19,
-          "peakKey": "2026-46",
-          "peakDate": "09/11/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 4,
-      "bestPeak": 19,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-44",
-      "firstDate": "26/10/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "rixton",
@@ -193595,6 +193649,34 @@
       "lastDate": "20/10/2014"
     },
     {
+      "id": "jamie miller",
+      "name": "Jamie Miller",
+      "tracks": [
+        {
+          "key": "baby doll|jamie miller",
+          "title": "Baby doll",
+          "credit": "Jamie Miller feat. Antonio Cipriano",
+          "firstKey": "2026-47",
+          "firstDate": "16/11/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 2,
+          "peak": 24,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 2,
+      "bestPeak": 24,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-47",
+      "firstDate": "16/11/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "cheat codes",
       "name": "Cheat Codes",
       "tracks": [
@@ -193791,6 +193873,34 @@
       "lastDate": "06/05/2024"
     },
     {
+      "id": "le crime",
+      "name": "Le Crime",
+      "tracks": [
+        {
+          "key": "bodycount|le crime",
+          "title": "Bodycount",
+          "credit": "Le Crime feat. Tk",
+          "firstKey": "2026-47",
+          "firstDate": "16/11/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 2,
+          "peak": 37,
+          "peakKey": "2026-48",
+          "peakDate": "23/11/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 2,
+      "bestPeak": 37,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-47",
+      "firstDate": "16/11/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
+    },
+    {
       "id": "chumbawamba",
       "name": "Chumbawamba",
       "tracks": [
@@ -193929,6 +194039,34 @@
       "firstDate": "13/02/2023",
       "lastKey": "2023-08",
       "lastDate": "20/02/2023"
+    },
+    {
+      "id": "ashe",
+      "name": "Ashe",
+      "tracks": [
+        {
+          "key": "stop the wedding|ashe",
+          "title": "Stop the wedding!",
+          "credit": "Ashe",
+          "firstKey": "2026-47",
+          "firstDate": "16/11/2026",
+          "lastKey": "2026-48",
+          "lastDate": "23/11/2026",
+          "weeks": 2,
+          "peak": 41,
+          "peakKey": "2026-47",
+          "peakDate": "16/11/2026"
+        }
+      ],
+      "trackCount": 1,
+      "totalWeeks": 2,
+      "bestPeak": 41,
+      "firstYear": 2026,
+      "lastYear": 2026,
+      "firstKey": "2026-47",
+      "firstDate": "16/11/2026",
+      "lastKey": "2026-48",
+      "lastDate": "23/11/2026"
     },
     {
       "id": "les fanatics",
@@ -195665,34 +195803,6 @@
       "firstDate": "17/10/2022",
       "lastKey": "2022-44",
       "lastDate": "31/10/2022"
-    },
-    {
-      "id": "sienna spiro",
-      "name": "Sienna Spiro",
-      "tracks": [
-        {
-          "key": "die on this hill|sienna spiro",
-          "title": "Die on this hill",
-          "credit": "Sienna Spiro",
-          "firstKey": "2025-53",
-          "firstDate": "29/12/2025",
-          "lastKey": "2026-01",
-          "lastDate": "29/12/2025",
-          "weeks": 2,
-          "peak": 56,
-          "peakKey": "2025-53",
-          "peakDate": "29/12/2025"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 2,
-      "bestPeak": 56,
-      "firstYear": 2025,
-      "lastYear": 2026,
-      "firstKey": "2025-53",
-      "firstDate": "29/12/2025",
-      "lastKey": "2026-01",
-      "lastDate": "29/12/2025"
     },
     {
       "id": "travi scott and kid cudi",
@@ -202191,34 +202301,6 @@
       "lastDate": "14/08/1995"
     },
     {
-      "id": "ashe",
-      "name": "Ashe",
-      "tracks": [
-        {
-          "key": "stop the wedding|ashe",
-          "title": "Stop the wedding!",
-          "credit": "Ashe",
-          "firstKey": "2026-47",
-          "firstDate": "16/11/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 1,
-          "peak": 41,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 1,
-      "bestPeak": 41,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-47",
-      "firstDate": "16/11/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
-    },
-    {
       "id": "mamido and francois feldman",
       "name": "Mamido & François Feldman",
       "tracks": [
@@ -203841,34 +203923,6 @@
       "firstDate": "12/12/1994",
       "lastKey": "1994-50",
       "lastDate": "12/12/1994"
-    },
-    {
-      "id": "le crime",
-      "name": "Le Crime",
-      "tracks": [
-        {
-          "key": "bodycount|le crime",
-          "title": "Bodycount",
-          "credit": "Le Crime feat. Tk",
-          "firstKey": "2026-47",
-          "firstDate": "16/11/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 1,
-          "peak": 50,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 1,
-      "bestPeak": 50,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-47",
-      "firstDate": "16/11/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "liam payne",
@@ -205829,34 +205883,6 @@
       "firstDate": "25/12/2023",
       "lastKey": "2023-52",
       "lastDate": "25/12/2023"
-    },
-    {
-      "id": "jamie miller",
-      "name": "Jamie Miller",
-      "tracks": [
-        {
-          "key": "baby doll|jamie miller",
-          "title": "Baby doll",
-          "credit": "Jamie Miller feat. Antonio Cipriano",
-          "firstKey": "2026-47",
-          "firstDate": "16/11/2026",
-          "lastKey": "2026-47",
-          "lastDate": "16/11/2026",
-          "weeks": 1,
-          "peak": 60,
-          "peakKey": "2026-47",
-          "peakDate": "16/11/2026"
-        }
-      ],
-      "trackCount": 1,
-      "totalWeeks": 1,
-      "bestPeak": 60,
-      "firstYear": 2026,
-      "lastYear": 2026,
-      "firstKey": "2026-47",
-      "firstDate": "16/11/2026",
-      "lastKey": "2026-47",
-      "lastDate": "16/11/2026"
     },
     {
       "id": "kaza",
