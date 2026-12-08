@@ -6188,7 +6188,9 @@
     "deezer_url": "https://www.deezer.com/track/1240000812",
     "artwork": "https://cdn-images.dzcdn.net/images/cover/2e3da2513ce2bae9a66a3d4bb8e76bcc/250x250-000000-80-0-0.jpg",
     "youtube_id": "b7k0a5hYnSI",
-    "youtube_url": "https://www.youtube.com/watch?v=b7k0a5hYnSI"
+    "youtube_url": "https://www.youtube.com/watch?v=b7k0a5hYnSI",
+    "dailymotion_id": "x2ol8b",
+    "dailymotion_url": "https://www.dailymotion.com/video/x2ol8b"
   },
   "disco lines and tinashe|no broke boys": {
     "artist": "Disco Lines and Tinashe",
@@ -8912,7 +8914,12 @@
     "youtube_url": "https://www.youtube.com/watch?v=mTyZMjezn6c",
     "deezer_id": 1189412762,
     "deezer_url": "https://www.deezer.com/track/1189412762",
-    "artwork": "https://cdn-images.dzcdn.net/images/cover/f9f3ffd8cede1864dffe89099a4f4d0d/250x250-000000-80-0-0.jpg"
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/f9f3ffd8cede1864dffe89099a4f4d0d/250x250-000000-80-0-0.jpg",
+    "apple_id": 1884031230,
+    "apple_url": "https://music.apple.com/us/album/ich-liebe-das-leben/1884031124?i=1884031230&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/01/1c/cf011c16-2f8d-a56b-2dd4-571f0a23c713/652450202604.jpg/300x300bb.jpg",
+    "dailymotion_id": "x2uoh2",
+    "dailymotion_url": "https://www.dailymotion.com/video/x2uoh2"
   },
   "benny rivers|step by step in time": {
     "artist": "Benny Rivers",
@@ -9003,7 +9010,12 @@
     "youtube_url": "https://www.youtube.com/watch?v=Dt13Wv6Opeo",
     "deezer_id": 1183661482,
     "deezer_url": "https://www.deezer.com/track/1183661482",
-    "artwork": "https://cdn-images.dzcdn.net/images/cover/532d1970574fdf812909164f0c2006c8/250x250-000000-80-0-0.jpg"
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/532d1970574fdf812909164f0c2006c8/250x250-000000-80-0-0.jpg",
+    "apple_id": 1572920324,
+    "apple_url": "https://music.apple.com/us/album/foi-por-conveni%C3%AAncia/1572920010?i=1572920324&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/95/17/14/951714f6-8738-a035-baf6-7e8360203e31/7891430581473.jpg/300x300bb.jpg",
+    "dailymotion_id": "x5am2nz",
+    "dailymotion_url": "https://www.dailymotion.com/video/x5am2nz"
   },
   "fafá de belém|vermelho": {
     "artist": "Fafá De Belém",
@@ -10233,7 +10245,17 @@
   "sampagne|365": {
     "artist": "Sampagne",
     "title": "365",
-    "cached_at": "2026-11-14"
+    "cached_at": "2026-11-14",
+    "youtube_id": "-8Ct4zzeuyo",
+    "youtube_url": "https://www.youtube.com/watch?v=-8Ct4zzeuyo",
+    "deezer_id": 4443166091,
+    "deezer_url": "https://www.deezer.com/track/4443166091",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/7ba7f0c1f94b4d6c9b0cf5d8744ba516/250x250-000000-80-0-0.jpg",
+    "apple_id": 1752460029,
+    "apple_url": "https://music.apple.com/us/album/365/1752460026?i=1752460029&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/9b/80/e69b80ca-17a3-9408-fba5-31c258a6712a/7316215938742.jpg/300x300bb.jpg",
+    "dailymotion_id": "x372l9z",
+    "dailymotion_url": "https://www.dailymotion.com/video/x372l9z"
   },
   "u2|midnight sunshine": {
     "artist": "U2",
@@ -10843,7 +10865,10 @@
     "deezer_url": "https://www.deezer.com/track/2728070371",
     "artwork": "https://cdn-images.dzcdn.net/images/cover/377470fb0413c43587769a7dea37f691/250x250-000000-80-0-0.jpg",
     "dailymotion_id": "x93lv8c",
-    "dailymotion_url": "https://www.dailymotion.com/video/x93lv8c"
+    "dailymotion_url": "https://www.dailymotion.com/video/x93lv8c",
+    "apple_id": 1737497080,
+    "apple_url": "https://music.apple.com/us/album/good-luck-babe/1737497078?i=1737497080&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/a7/c4/29a7c478-351d-25eb-a116-3e68118cdab8/24UMGIM31246.rgb.jpg/300x300bb.jpg"
   },
   "beyond|灰色軌跡": {
     "artist": "Beyond",
@@ -13152,7 +13177,17 @@
   "michael bublã|holly jolly christmas": {
     "artist": "Michael BublÃ©",
     "title": "Holly Jolly Christmas",
-    "cached_at": "2026-11-23"
+    "cached_at": "2026-11-23",
+    "youtube_id": "Dkq3LD-4pmM",
+    "youtube_url": "https://www.youtube.com/watch?v=Dkq3LD-4pmM",
+    "deezer_id": 2502270181,
+    "deezer_url": "https://www.deezer.com/track/2502270181",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/5fb69ef1faa25955790d99949db7eb8a/250x250-000000-80-0-0.jpg",
+    "apple_id": 669854837,
+    "apple_url": "https://music.apple.com/us/album/holly-jolly-christmas/669854820?i=669854837&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/300x300bb.jpg",
+    "dailymotion_id": "x9v1brg",
+    "dailymotion_url": "https://www.dailymotion.com/video/x9v1brg"
   },
   "raven voices|ich weiã wer du bist": {
     "artist": "Raven Voices",
@@ -14033,7 +14068,12 @@
     "youtube_url": "https://www.youtube.com/watch?v=7ifR8e0IYUE",
     "deezer_id": 4110758431,
     "deezer_url": "https://www.deezer.com/track/4110758431",
-    "artwork": "https://cdn-images.dzcdn.net/images/cover/83b583e7dea6b7be612742aebf42abe2/250x250-000000-80-0-0.jpg"
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/83b583e7dea6b7be612742aebf42abe2/250x250-000000-80-0-0.jpg",
+    "apple_id": 6783824391,
+    "apple_url": "https://music.apple.com/us/album/here-in-my-arms-enjoy-the-silence/6783824390?i=6783824391&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/8e/34/fc8e3453-eb19-3422-d23c-a21073c9ec69/8718522602177.png/300x300bb.jpg",
+    "dailymotion_id": "x6sjorj",
+    "dailymotion_url": "https://www.dailymotion.com/video/x6sjorj"
   },
   "shirts0001|erika  german marching song": {
     "artist": "shirts0001",
@@ -14077,7 +14117,12 @@
     "youtube_url": "https://www.youtube.com/watch?v=TeccAtqd5K8",
     "deezer_id": 3595343932,
     "deezer_url": "https://www.deezer.com/track/3595343932",
-    "artwork": "https://cdn-images.dzcdn.net/images/cover/96eabb280f2d7af6f50f20d8e316930a/250x250-000000-80-0-0.jpg"
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/96eabb280f2d7af6f50f20d8e316930a/250x250-000000-80-0-0.jpg",
+    "apple_id": 1442810074,
+    "apple_url": "https://music.apple.com/us/album/run-away-with-me/1442810070?i=1442810074&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/b9/9b/8eb99b2a-f730-0df5-3c2c-4175d57cd84d/15UMGIM31527.rgb.jpg/300x300bb.jpg",
+    "dailymotion_id": "x5msbsf",
+    "dailymotion_url": "https://www.dailymotion.com/video/x5msbsf"
   },
   "jaxson blue sounds|take a little": {
     "artist": "Jaxson Blue Sounds",
@@ -14090,7 +14135,12 @@
   "musicairecords|halo halo kocham ciä": {
     "artist": "Musicairecords",
     "title": "Halo Halo Kocham CiÄ",
-    "cached_at": "2026-12-01"
+    "cached_at": "2026-12-01",
+    "deezer_id": 3437293601,
+    "deezer_url": "https://www.deezer.com/track/3437293601",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/719c6f1fa935e8c8799095dfc3920cf6/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x5cl1tp",
+    "dailymotion_url": "https://www.dailymotion.com/video/x5cl1tp"
   },
   "nino de angelo|heiligabend bei uns": {
     "artist": "Nino de Angelo",
@@ -14105,7 +14155,10 @@
   "ella endlich|kã¼ss mich halt mich lieb mich": {
     "artist": "Ella Endlich",
     "title": "KÃ¼ss mich, halt mich, lieb mich",
-    "cached_at": "2026-12-01"
+    "cached_at": "2026-12-01",
+    "deezer_id": 3051549201,
+    "deezer_url": "https://www.deezer.com/track/3051549201",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/78fd48dc88db68726d545fb8885d703b/250x250-000000-80-0-0.jpg"
   },
   "voxxclub|rock mi": {
     "artist": "voXXclub",
@@ -14190,7 +14243,14 @@
   "hypnotic brass ensemble|war": {
     "artist": "Hypnotic Brass Ensemble",
     "title": "War",
-    "cached_at": "2026-12-01"
+    "cached_at": "2026-12-01",
+    "youtube_id": "ggOVNYFlP7Q",
+    "youtube_url": "https://www.youtube.com/watch?v=ggOVNYFlP7Q",
+    "deezer_id": 488307582,
+    "deezer_url": "https://www.deezer.com/track/488307582",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/1507efcabba207393c6617173587bf88/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x5cq3y",
+    "dailymotion_url": "https://www.dailymotion.com/video/x5cq3y"
   },
   "ofenbach  norma jean martine|set me free": {
     "artist": "Ofenbach & Norma Jean Martine",
@@ -14210,7 +14270,9 @@
   "john lennon  yoko ono|happy xmas  the ultimate mix": {
     "artist": "John Lennon & Yoko Ono",
     "title": "Happy Xmas (War Is Over) [The Ultimate Mix]",
-    "cached_at": "2026-12-01"
+    "cached_at": "2026-12-01",
+    "youtube_id": "g_kj60DIq2M",
+    "youtube_url": "https://www.youtube.com/watch?v=g_kj60DIq2M"
   },
   "bonnie tyler|total eclipse of the heart": {
     "artist": "Bonnie Tyler",
@@ -14667,5 +14729,1300 @@
     "artist": "Jennifer Warnes",
     "title": "Whole of the Moon",
     "cached_at": "2026-12-01"
+  },
+  "nat king cole|the christmas song": {
+    "artist": "Nat King Cole",
+    "title": "The Christmas Song (a merry christmas to you)",
+    "cached_at": "2026-12-08",
+    "youtube_id": "oGoFhyVtQfE",
+    "youtube_url": "https://www.youtube.com/watch?v=oGoFhyVtQfE",
+    "deezer_id": 4228126,
+    "deezer_url": "https://www.deezer.com/track/4228126",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/ad4d23c0dfec21890ad50cceb913dcb6/250x250-000000-80-0-0.jpg",
+    "apple_id": 1435551062,
+    "apple_url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/300x300bb.jpg",
+    "dailymotion_id": "x54ipbk",
+    "dailymotion_url": "https://www.dailymotion.com/video/x54ipbk"
+  },
+  "bing crosby|white christmas": {
+    "artist": "Bing Crosby",
+    "title": "White Christmas",
+    "cached_at": "2026-12-08",
+    "youtube_id": "v5ryZdpEHqM",
+    "youtube_url": "https://www.youtube.com/watch?v=v5ryZdpEHqM",
+    "deezer_id": 788295,
+    "deezer_url": "https://www.deezer.com/track/788295",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/a2e07ccc38df189b4d90857dcdb2f419/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x8fr1e5",
+    "dailymotion_url": "https://www.dailymotion.com/video/x8fr1e5"
+  },
+  "nat king cole|deck the halls": {
+    "artist": "Nat King Cole",
+    "title": "Deck The Halls",
+    "cached_at": "2026-12-08",
+    "youtube_id": "3naWt8_u35s",
+    "youtube_url": "https://www.youtube.com/watch?v=3naWt8_u35s",
+    "deezer_id": 555637652,
+    "deezer_url": "https://www.deezer.com/track/555637652",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/6031126fa3018baa2ed1504691abedf1/250x250-000000-80-0-0.jpg",
+    "apple_id": 1435551063,
+    "apple_url": "https://music.apple.com/us/album/deck-the-hall/1435551048?i=1435551063&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/300x300bb.jpg",
+    "dailymotion_id": "x8518qe",
+    "dailymotion_url": "https://www.dailymotion.com/video/x8518qe"
+  },
+  "gene autry|here comes santa claus": {
+    "artist": "Gene Autry",
+    "title": "Here Comes Santa Claus (down Santa Claus Lane)",
+    "cached_at": "2026-12-08",
+    "youtube_id": "JhcLpwlA-ZA",
+    "youtube_url": "https://www.youtube.com/watch?v=JhcLpwlA-ZA",
+    "deezer_id": 587001,
+    "deezer_url": "https://www.deezer.com/track/587001",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/2b81561ebb4ce1c49ee8b70b7e400914/250x250-000000-80-0-0.jpg",
+    "apple_id": 200299248,
+    "apple_url": "https://music.apple.com/us/album/here-comes-santa-claus-right-down-santa-claus-lane/200299213?i=200299248&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/300x300bb.jpg",
+    "dailymotion_id": "x6ycmn7",
+    "dailymotion_url": "https://www.dailymotion.com/video/x6ycmn7"
+  },
+  "chuck berry|run rudolph run": {
+    "artist": "Chuck Berry",
+    "title": "Run Rudolph Run",
+    "cached_at": "2026-12-08",
+    "youtube_id": "YiadNVhaGwk",
+    "youtube_url": "https://www.youtube.com/watch?v=YiadNVhaGwk",
+    "deezer_id": 7372854,
+    "deezer_url": "https://www.deezer.com/track/7372854",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/e9747edf3884b8d6137f3545634d5c67/250x250-000000-80-0-0.jpg",
+    "apple_id": 1443832242,
+    "apple_url": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/300x300bb.jpg",
+    "dailymotion_id": "x1hxxcz",
+    "dailymotion_url": "https://www.dailymotion.com/video/x1hxxcz"
+  },
+  "eartha kitt|santa baby": {
+    "artist": "Eartha Kitt",
+    "title": "Santa Baby",
+    "cached_at": "2026-12-08",
+    "youtube_id": "HTCFi4l3nkY",
+    "youtube_url": "https://www.youtube.com/watch?v=HTCFi4l3nkY",
+    "deezer_id": 960351,
+    "deezer_url": "https://www.deezer.com/track/960351",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/aadcea1d8b154c8ea4e7d5b0bd7ccdc4/250x250-000000-80-0-0.jpg",
+    "apple_id": 1742830149,
+    "apple_url": "https://music.apple.com/us/album/santa-baby/1742830130?i=1742830149&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/4c/02/a44c02d8-1b39-2b9e-525b-b9febd4685dc/196872062465.jpg/300x300bb.jpg",
+    "dailymotion_id": "x22gv44",
+    "dailymotion_url": "https://www.dailymotion.com/video/x22gv44"
+  },
+  "perry como|its beginning to look a lot like christmas": {
+    "artist": "Perry Como",
+    "title": "It's Beginning To Look A Lot Like Christmas",
+    "cached_at": "2026-12-08",
+    "youtube_id": "SnunPV-XTbA",
+    "youtube_url": "https://www.youtube.com/watch?v=SnunPV-XTbA",
+    "deezer_id": 1563777342,
+    "deezer_url": "https://www.deezer.com/track/1563777342",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/a8b321e83cc4eadb93e090d026c0ac1b/250x250-000000-80-0-0.jpg",
+    "apple_id": 6821811875,
+    "apple_url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas-with/6821811501?i=6821811875&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/b8/2d/34b82deb-3da4-366e-0689-2c9a1a06ec53/196874823064.jpg/300x300bb.jpg",
+    "dailymotion_id": "x8g36je",
+    "dailymotion_url": "https://www.dailymotion.com/video/x8g36je"
+  },
+  "elvis presley|blue christmas": {
+    "artist": "Elvis Presley",
+    "title": "Blue Christmas",
+    "cached_at": "2026-12-08",
+    "youtube_id": "3KK6sMo8NBY",
+    "youtube_url": "https://www.youtube.com/watch?v=3KK6sMo8NBY",
+    "deezer_id": 571386742,
+    "deezer_url": "https://www.deezer.com/track/571386742",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/606f180b6b239c79978e024775825c6e/250x250-000000-80-0-0.jpg",
+    "apple_id": 676288368,
+    "apple_url": "https://music.apple.com/us/album/blue-christmas/676288305?i=676288368&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/04/02/e0040287-bd23-a030-693b-c48d146de930/886444095303.jpg/300x300bb.jpg",
+    "dailymotion_id": "x154ec",
+    "dailymotion_url": "https://www.dailymotion.com/video/x154ec"
+  },
+  "jonas brothers|like its christmas": {
+    "artist": "Jonas Brothers",
+    "title": "Like It's Christmas",
+    "cached_at": "2026-12-08",
+    "youtube_id": "d_Bb8wRx_T4",
+    "youtube_url": "https://www.youtube.com/watch?v=d_Bb8wRx_T4",
+    "deezer_id": 796276052,
+    "deezer_url": "https://www.deezer.com/track/796276052",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/78e89631814931e2364472d5884faf83/250x250-000000-80-0-0.jpg",
+    "apple_id": 1485796558,
+    "apple_url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/300x300bb.jpg",
+    "dailymotion_id": "x7oyra6",
+    "dailymotion_url": "https://www.dailymotion.com/video/x7oyra6"
+  },
+  "gene autry|rudolph the rednosed reindeer": {
+    "artist": "Gene Autry",
+    "title": "Rudolph The Red-nosed Reindeer",
+    "cached_at": "2026-12-08",
+    "youtube_id": "44bL90HP0Ys",
+    "youtube_url": "https://www.youtube.com/watch?v=44bL90HP0Ys",
+    "deezer_id": 609537,
+    "deezer_url": "https://www.deezer.com/track/609537",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/bbaca2f44f26e943176a33aa79a8541f/250x250-000000-80-0-0.jpg",
+    "apple_id": 200299291,
+    "apple_url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/300x300bb.jpg",
+    "dailymotion_id": "x8l0tdq",
+    "dailymotion_url": "https://www.dailymotion.com/video/x8l0tdq"
+  },
+  "lainey wilson|just a woman": {
+    "artist": "Lainey Wilson",
+    "title": "Just A Woman",
+    "cached_at": "2026-12-08",
+    "youtube_id": "TyuLizXINCI",
+    "youtube_url": "https://www.youtube.com/watch?v=TyuLizXINCI",
+    "deezer_id": 4408409951,
+    "deezer_url": "https://www.deezer.com/track/4408409951",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/de91f99dc333785a44ee65c3184e3bd1/250x250-000000-80-0-0.jpg",
+    "apple_id": 6831322526,
+    "apple_url": "https://music.apple.com/us/album/just-a-woman/6831322525?i=6831322526&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/13/5d/92135d81-90ce-eed6-76ba-c9cc2d35f613/4099964306293.jpg/300x300bb.jpg",
+    "dailymotion_id": "x9xovjs",
+    "dailymotion_url": "https://www.dailymotion.com/video/x9xovjs"
+  },
+  "playboi carti|ahh yea": {
+    "artist": "Playboi Carti",
+    "title": "Ahh Yea",
+    "cached_at": "2026-12-08",
+    "youtube_id": "o6unApIGfJs",
+    "youtube_url": "https://www.youtube.com/watch?v=o6unApIGfJs",
+    "deezer_id": 4343840802,
+    "deezer_url": "https://www.deezer.com/track/4343840802",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/250x250-000000-80-0-0.jpg",
+    "apple_id": 1737320968,
+    "apple_url": "https://music.apple.com/us/album/type-shit/1737320962?i=1737320968&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/b6/46/feb64670-4fe7-bbc0-1101-c5f11bfb6905/196871937399.jpg/300x300bb.jpg",
+    "dailymotion_id": "xa57sj4",
+    "dailymotion_url": "https://www.dailymotion.com/video/xa57sj4"
+  },
+  "greatest gain jose feliciano|feliz navidad": {
+    "artist": "Greatest Gain Jose Feliciano",
+    "title": "Feliz Navidad",
+    "cached_at": "2026-12-08",
+    "youtube_id": "JIEojH3OlBg",
+    "youtube_url": "https://www.youtube.com/watch?v=JIEojH3OlBg",
+    "deezer_id": 991049,
+    "deezer_url": "https://www.deezer.com/track/991049",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/0eb398ac6e1195c3812f45f45aae178c/250x250-000000-80-0-0.jpg",
+    "apple_id": 255615879,
+    "apple_url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/300x300bb.jpg",
+    "dailymotion_id": "x57p9vw",
+    "dailymotion_url": "https://www.dailymotion.com/video/x57p9vw"
+  },
+  "leona lewis|one more sleep": {
+    "artist": "Leona Lewis",
+    "title": "One More Sleep",
+    "cached_at": "2026-12-08",
+    "youtube_id": "j-_1-uJ6Ml4",
+    "youtube_url": "https://www.youtube.com/watch?v=j-_1-uJ6Ml4",
+    "deezer_id": 72435416,
+    "deezer_url": "https://www.deezer.com/track/72435416",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/726a05074f3b2581ed446d361422415e/250x250-000000-80-0-0.jpg",
+    "apple_id": 733985599,
+    "apple_url": "https://music.apple.com/us/album/one-more-sleep/733985194?i=733985599&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/1a/f6/f1/1af6f136-ee52-aea9-609c-b43773767848/dj.rtymjggo.jpg/300x300bb.jpg",
+    "dailymotion_id": "x181v4h",
+    "dailymotion_url": "https://www.dailymotion.com/video/x181v4h"
+  },
+  "eagles|please come home for christmas": {
+    "artist": "Eagles",
+    "title": "Please Come Home For Christmas",
+    "cached_at": "2026-12-08",
+    "youtube_id": "7Rv3wfwIVBc",
+    "youtube_url": "https://www.youtube.com/watch?v=7Rv3wfwIVBc",
+    "deezer_id": 68099545,
+    "deezer_url": "https://www.deezer.com/track/68099545",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/8865ea11feb44503b118ea4c2021b321/250x250-000000-80-0-0.jpg",
+    "apple_id": 635815759,
+    "apple_url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/300x300bb.jpg",
+    "dailymotion_id": "x3c8gjo",
+    "dailymotion_url": "https://www.dailymotion.com/video/x3c8gjo"
+  },
+  "john williams|carol of the bells": {
+    "artist": "John Williams",
+    "title": "Carol Of The Bells",
+    "cached_at": "2026-12-08",
+    "youtube_id": "RGqVS6ONO4Y",
+    "youtube_url": "https://www.youtube.com/watch?v=RGqVS6ONO4Y",
+    "deezer_id": 110148756,
+    "deezer_url": "https://www.deezer.com/track/110148756",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/4149242a41a6ed4390bfa9819c72949d/250x250-000000-80-0-0.jpg",
+    "apple_id": 1049529730,
+    "apple_url": "https://music.apple.com/us/album/carol-of-the-bells/1049526462?i=1049529730&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/01/3b/9c013b6d-a316-3119-a94a-c2ef2fbfbefa/886445465518.jpg/300x300bb.jpg",
+    "dailymotion_id": "xtrgs",
+    "dailymotion_url": "https://www.dailymotion.com/video/xtrgs"
+  },
+  "kelly clarkson and ariana grande|santa cant you hear me": {
+    "artist": "Kelly Clarkson and Ariana Grande",
+    "title": "Santa Can't You Hear Me",
+    "cached_at": "2026-12-08",
+    "youtube_id": "G7461Gf60ug",
+    "youtube_url": "https://www.youtube.com/watch?v=G7461Gf60ug",
+    "deezer_id": 1519413812,
+    "deezer_url": "https://www.deezer.com/track/1519413812",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/a2fb9540f4b29a9e270019f8de531ee2/250x250-000000-80-0-0.jpg",
+    "apple_id": 1586039529,
+    "apple_url": "https://music.apple.com/us/album/santa-cant-you-hear-me/1586039341?i=1586039529&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/31/1c/4e/311c4e60-af75-321d-7323-1a31ffd08eb0/075679773852.jpg/300x300bb.jpg",
+    "dailymotion_id": "x22w86h",
+    "dailymotion_url": "https://www.dailymotion.com/video/x22w86h"
+  },
+  "kylie minogue|xmas": {
+    "artist": "Kylie Minogue",
+    "title": "Xmas",
+    "cached_at": "2026-12-08",
+    "youtube_id": "3B5Zcou91yA",
+    "youtube_url": "https://www.youtube.com/watch?v=3B5Zcou91yA",
+    "deezer_id": 4185325122,
+    "deezer_url": "https://www.deezer.com/track/4185325122",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/bbafd156e23ba2ea9214d4566dfe5e93/250x250-000000-80-0-0.jpg",
+    "apple_id": 6796030715,
+    "apple_url": "https://music.apple.com/us/album/xmas/6796030567?i=6796030715&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/04/53/460453db-a937-a90f-5246-98e36d8d436d/5026854149585.jpg/300x300bb.jpg",
+    "dailymotion_id": "x3njbs",
+    "dailymotion_url": "https://www.dailymotion.com/video/x3njbs"
+  },
+  "sienna spiro|pure": {
+    "artist": "Sienna Spiro",
+    "title": "Pure",
+    "cached_at": "2026-12-08",
+    "youtube_id": "jaCxgxTScjc",
+    "youtube_url": "https://www.youtube.com/watch?v=jaCxgxTScjc",
+    "deezer_id": 4115963521,
+    "deezer_url": "https://www.deezer.com/track/4115963521",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/829561655b52dcf1525d4deb452b0986/250x250-000000-80-0-0.jpg",
+    "apple_id": 6769552686,
+    "apple_url": "https://music.apple.com/us/album/pure/6769552402?i=6769552686&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/e5/61/f4e561f5-3e73-68c7-7ca4-295ac5a063ed/26UMGIM51351.rgb.jpg/300x300bb.jpg",
+    "dailymotion_id": "xamgtle",
+    "dailymotion_url": "https://www.dailymotion.com/video/xamgtle"
+  },
+  "finneas|my moon my man": {
+    "artist": "Finneas",
+    "title": "My Moon My Man",
+    "cached_at": "2026-12-08",
+    "youtube_id": "ltYq-jalYm0",
+    "youtube_url": "https://www.youtube.com/watch?v=ltYq-jalYm0",
+    "deezer_id": 13653705,
+    "deezer_url": "https://www.deezer.com/track/13653705",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/74eb03211d8bae69db33df049941baa1/250x250-000000-80-0-0.jpg",
+    "apple_id": 6836975962,
+    "apple_url": "https://music.apple.com/us/album/my-moon-my-man/6836975780?i=6836975962&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/2a/7b/522a7b49-5d4d-0e06-e307-43868674d455/26UM1IM49793.rgb.jpg/300x300bb.jpg",
+    "dailymotion_id": "xc1depe",
+    "dailymotion_url": "https://www.dailymotion.com/video/xc1depe"
+  },
+  "coldplay|christmas lights": {
+    "artist": "Coldplay",
+    "title": "Christmas Lights",
+    "cached_at": "2026-12-08",
+    "youtube_id": "z1rYmzQ8C9Q",
+    "youtube_url": "https://www.youtube.com/watch?v=z1rYmzQ8C9Q",
+    "deezer_id": 7857354,
+    "deezer_url": "https://www.deezer.com/track/7857354",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/e75db98b4f3f7de6c55a3c754b93e066/250x250-000000-80-0-0.jpg",
+    "apple_id": 693526009,
+    "apple_url": "https://music.apple.com/us/album/christmas-lights/693525980?i=693526009&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/51/a3/c6/51a3c6b0-e243-7330-b27b-67bd625ff4ec/5099907194658.jpg/300x300bb.jpg",
+    "dailymotion_id": "xg0l95",
+    "dailymotion_url": "https://www.dailymotion.com/video/xg0l95"
+  },
+  "east 17|stay another day": {
+    "artist": "EAST 17",
+    "title": "STAY ANOTHER DAY",
+    "cached_at": "2026-12-08",
+    "youtube_id": "-wNhdjoF-6M",
+    "youtube_url": "https://www.youtube.com/watch?v=-wNhdjoF-6M",
+    "deezer_id": 428735552,
+    "deezer_url": "https://www.deezer.com/track/428735552",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/520485bd34fb2a93d1fde7c76f1cc617/250x250-000000-80-0-0.jpg",
+    "apple_id": 1313407184,
+    "apple_url": "https://music.apple.com/us/album/stay-another-day/1313406909?i=1313407184&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1b/ce/e3/1bcee3fd-2ff6-e727-421c-368881941dd5/639842819725.jpg/300x300bb.jpg",
+    "dailymotion_id": "x1kagn",
+    "dailymotion_url": "https://www.dailymotion.com/video/x1kagn"
+  },
+  "out of my mind feat kanye west|new": {
+    "artist": "OUT OF MY MIND feat. KANYE WEST",
+    "title": "New",
+    "cached_at": "2026-12-08",
+    "youtube_id": "xJy1bCLx_Kc",
+    "youtube_url": "https://www.youtube.com/watch?v=xJy1bCLx_Kc",
+    "deezer_id": 4440022731,
+    "deezer_url": "https://www.deezer.com/track/4440022731",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/ca9882f051307fb1e6a77c71b9136171/250x250-000000-80-0-0.jpg",
+    "apple_id": 6833936898,
+    "apple_url": "https://music.apple.com/us/album/out-of-my-mind/6833936896?i=6833936898&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/54/13/8d5413f8-e1a5-8616-5f3f-89e29f057b7a/712132285483_cover.jpg/300x300bb.jpg",
+    "dailymotion_id": "x38qvj3",
+    "dailymotion_url": "https://www.dailymotion.com/video/x38qvj3"
+  },
+  "laufey|santa baby": {
+    "artist": "LAUFEY",
+    "title": "SANTA BABY",
+    "cached_at": "2026-12-08",
+    "youtube_id": "6_SsGMeJIHk",
+    "youtube_url": "https://www.youtube.com/watch?v=6_SsGMeJIHk",
+    "deezer_id": 3041651671,
+    "deezer_url": "https://www.deezer.com/track/3041651671",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/0706de5a7d9c3ceacf17ccb31091ae1f/250x250-000000-80-0-0.jpg",
+    "apple_id": 1773396393,
+    "apple_url": "https://music.apple.com/us/album/santa-baby/1773396391?i=1773396393&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/d1/1e/d6d11ee1-0513-a881-5525-2e58346e4712/198846580685.jpg/300x300bb.jpg",
+    "dailymotion_id": "x9v1br8",
+    "dailymotion_url": "https://www.dailymotion.com/video/x9v1br8"
+  },
+  "justice ft michael mcdonald|starting from zero": {
+    "artist": "JUSTICE FT MICHAEL MCDONALD",
+    "title": "STARTING FROM ZERO",
+    "cached_at": "2026-12-08",
+    "youtube_id": "hYvK824FQK8",
+    "youtube_url": "https://www.youtube.com/watch?v=hYvK824FQK8",
+    "deezer_id": 4405706101,
+    "deezer_url": "https://www.deezer.com/track/4405706101",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/e79f46f73f256fb9f7dcacc0cc344d1b/250x250-000000-80-0-0.jpg",
+    "apple_id": 6812476962,
+    "apple_url": "https://music.apple.com/us/album/starting-from-zero-feat-michael-mcdonald/6812476961?i=6812476962&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/300x300bb.jpg",
+    "dailymotion_id": "x6un1b3",
+    "dailymotion_url": "https://www.dailymotion.com/video/x6un1b3"
+  },
+  "i believe in father christmas feat greg lake|re": {
+    "artist": "I BELIEVE IN FATHER CHRISTMAS feat. GREG LAKE",
+    "title": "RE",
+    "cached_at": "2026-12-08",
+    "youtube_id": "AsbrNI6MCew",
+    "youtube_url": "https://www.youtube.com/watch?v=AsbrNI6MCew",
+    "deezer_id": 3782846202,
+    "deezer_url": "https://www.deezer.com/track/3782846202",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/918052b561dcb0c7be3975cf48f8d7cf/250x250-000000-80-0-0.jpg",
+    "apple_id": 1620864046,
+    "apple_url": "https://music.apple.com/us/album/i-believe-in-father-christmas/1620864045?i=1620864046&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/e7/36/63e7368b-b15d-ba05-cd6a-a8cc203968ac/4050538184914.jpg/300x300bb.jpg",
+    "dailymotion_id": "x9y40ki",
+    "dailymotion_url": "https://www.dailymotion.com/video/x9y40ki"
+  },
+  "misha kovar|weihnachtstraum": {
+    "artist": "Misha Kovar",
+    "title": "Weihnachtstraum",
+    "cached_at": "2026-12-08",
+    "youtube_id": "h_wl-ZPoflQ",
+    "youtube_url": "https://www.youtube.com/watch?v=h_wl-ZPoflQ",
+    "deezer_id": 4394757961,
+    "deezer_url": "https://www.deezer.com/track/4394757961",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/8afaa010d03bc1b451cb9d6f170956a0/250x250-000000-80-0-0.jpg",
+    "apple_id": 6828343389,
+    "apple_url": "https://music.apple.com/us/album/weihnachtstraum/6828343384?i=6828343389&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/18/2e/c6182ef9-5b1e-e0ae-1913-829e9582ed7b/4099964304800.jpg/300x300bb.jpg",
+    "dailymotion_id": "x62bh6",
+    "dailymotion_url": "https://www.dailymotion.com/video/x62bh6"
+  },
+  "herbert grãnemeyer|familie": {
+    "artist": "Herbert GrÃ¶nemeyer",
+    "title": "Familie",
+    "cached_at": "2026-12-08",
+    "youtube_id": "0KO-EOD7tT8",
+    "youtube_url": "https://www.youtube.com/watch?v=0KO-EOD7tT8",
+    "deezer_id": 4442444311,
+    "deezer_url": "https://www.deezer.com/track/4442444311",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/bc9e133359eccd35a3f59c726de85e50/250x250-000000-80-0-0.jpg",
+    "apple_id": 883513676,
+    "apple_url": "https://music.apple.com/us/album/family/883513360?i=883513676&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4b/af/f0/4baff0ae-1795-7807-128c-4259ad2fd970/TKCA-72775.jpg/300x300bb.jpg",
+    "dailymotion_id": "x2vpt3",
+    "dailymotion_url": "https://www.dailymotion.com/video/x2vpt3"
+  },
+  "chris de burgh|the bells of christmas": {
+    "artist": "Chris de Burgh",
+    "title": "The Bells of Christmas",
+    "cached_at": "2026-12-08",
+    "youtube_id": "uFV9bp2b3co",
+    "youtube_url": "https://www.youtube.com/watch?v=uFV9bp2b3co",
+    "deezer_id": 15176710,
+    "deezer_url": "https://www.deezer.com/track/15176710",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/201ed1f4ccb18fcdad768c1854b74d8b/250x250-000000-80-0-0.jpg",
+    "apple_id": 427563043,
+    "apple_url": "https://music.apple.com/us/album/the-bells-of-christmas/427563001?i=427563043&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/82/0d/d3/820dd368-23db-f27c-92fc-b7d3094ed014/mzi.hvisnncg.jpg/300x300bb.jpg",
+    "dailymotion_id": "x3jfn4t",
+    "dailymotion_url": "https://www.dailymotion.com/video/x3jfn4t"
+  },
+  "die toten hosen  vicky leandros|ich liebe das leben": {
+    "artist": "Die Toten Hosen & Vicky Leandros",
+    "title": "Ich liebe das Leben",
+    "cached_at": "2026-12-08",
+    "youtube_id": "WNSMEYuXPOQ",
+    "youtube_url": "https://www.youtube.com/watch?v=WNSMEYuXPOQ",
+    "deezer_id": 3892371681,
+    "deezer_url": "https://www.deezer.com/track/3892371681",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/abf6ccd6c1194ccd49d26db91b9b5cfa/250x250-000000-80-0-0.jpg",
+    "apple_id": 1884031230,
+    "apple_url": "https://music.apple.com/us/album/ich-liebe-das-leben/1884031124?i=1884031230&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/01/1c/cf011c16-2f8d-a56b-2dd4-571f0a23c713/652450202604.jpg/300x300bb.jpg",
+    "dailymotion_id": "x2uoh2",
+    "dailymotion_url": "https://www.dailymotion.com/video/x2uoh2"
+  },
+  "oho bani herbert grãnemeyer  ericson|zeit dass sich was dreht": {
+    "artist": "$OHO BANI, Herbert GrÃ¶nemeyer & Ericson",
+    "title": "ZEIT, DASS SICH WAS DREHT",
+    "cached_at": "2026-12-08",
+    "deezer_id": 2651438972,
+    "deezer_url": "https://www.deezer.com/track/2651438972",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/1e07785abc910106346ac8537b009352/250x250-000000-80-0-0.jpg",
+    "apple_id": 1747602267,
+    "apple_url": "https://music.apple.com/us/album/zeit-dass-sich-was-dreht/1747601319?i=1747602267&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/ff/2c/55ff2c62-5dd6-5a9f-ceef-0f85cfa14a76/24CRGIM41698.rgb.jpg/300x300bb.jpg",
+    "dailymotion_id": "x2vpt3",
+    "dailymotion_url": "https://www.dailymotion.com/video/x2vpt3"
+  },
+  "swiss gospel singers christer lãvold  chris de burgh|the bells of christmas": {
+    "artist": "Swiss Gospel Singers, Christer LÃ¶vold & Chris de Burgh",
+    "title": "The Bells of Christmas",
+    "cached_at": "2026-12-08",
+    "apple_id": 1822407178,
+    "apple_url": "https://music.apple.com/us/album/the-bells-of-christmas/1822406572?i=1822407178&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/5b/0e/cf5b0efc-ab1e-aef5-e8a9-4a90f926cc2f/4099964006100.jpg/300x300bb.jpg",
+    "dailymotion_id": "x899hsj",
+    "dailymotion_url": "https://www.dailymotion.com/video/x899hsj"
+  },
+  "peter fox  2nd movement|tilt": {
+    "artist": "Peter Fox & 2nd Movement",
+    "title": "Tilt !",
+    "cached_at": "2026-12-08",
+    "youtube_id": "yo54Zsd2o6U",
+    "youtube_url": "https://www.youtube.com/watch?v=yo54Zsd2o6U",
+    "deezer_id": 4438439721,
+    "deezer_url": "https://www.deezer.com/track/4438439721",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/f5fa58fc9943845325fa32dff3becb3c/250x250-000000-80-0-0.jpg",
+    "apple_id": 6825721581,
+    "apple_url": "https://music.apple.com/us/album/tilt/6825721113?i=6825721581&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/5c/1a/835c1a13-2ff7-c99d-4d6a-f7e95f7e2305/cover_4068992983578.jpg/300x300bb.jpg",
+    "dailymotion_id": "x5outwv",
+    "dailymotion_url": "https://www.dailymotion.com/video/x5outwv"
+  },
+  "helene fischer|berãhr mich": {
+    "artist": "Helene Fischer",
+    "title": "BERÃHR MICH",
+    "cached_at": "2026-12-08",
+    "youtube_id": "j_fSqGdtwO8",
+    "youtube_url": "https://www.youtube.com/watch?v=j_fSqGdtwO8",
+    "deezer_id": 4442297331,
+    "deezer_url": "https://www.deezer.com/track/4442297331",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/f2f76b143f29d51a54303faf8c613691/250x250-000000-80-0-0.jpg",
+    "apple_id": 6824513839,
+    "apple_url": "https://music.apple.com/us/album/ber%C3%BChr-mich/6824513570?i=6824513839&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/06/cb/a206cbe6-dc24-51d8-cee1-595e1404e0c6/26UM1IM36082.rgb.jpg/300x300bb.jpg",
+    "dailymotion_id": "x7xcgr8",
+    "dailymotion_url": "https://www.dailymotion.com/video/x7xcgr8"
+  },
+  "vicky leandros  stereoact|ich liebe das leben": {
+    "artist": "Vicky Leandros & Stereoact",
+    "title": "Ich liebe das Leben (Stereoact #Remix)",
+    "cached_at": "2026-12-08",
+    "youtube_id": "i8MGfaHTqd8",
+    "youtube_url": "https://www.youtube.com/watch?v=i8MGfaHTqd8",
+    "deezer_id": 1189412762,
+    "deezer_url": "https://www.deezer.com/track/1189412762",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/f9f3ffd8cede1864dffe89099a4f4d0d/250x250-000000-80-0-0.jpg",
+    "apple_id": 1884031230,
+    "apple_url": "https://music.apple.com/us/album/ich-liebe-das-leben/1884031124?i=1884031230&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/01/1c/cf011c16-2f8d-a56b-2dd4-571f0a23c713/652450202604.jpg/300x300bb.jpg",
+    "dailymotion_id": "x2uoh2",
+    "dailymotion_url": "https://www.dailymotion.com/video/x2uoh2"
+  },
+  "matterz  zate|wenn du gehst": {
+    "artist": "Matterz & Zate",
+    "title": "Wenn du gehst",
+    "cached_at": "2026-12-08",
+    "youtube_id": "neYdC85OuTE",
+    "youtube_url": "https://www.youtube.com/watch?v=neYdC85OuTE",
+    "deezer_id": 3986747271,
+    "deezer_url": "https://www.deezer.com/track/3986747271",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/da7d759220b3e61bfdf36e83a1666b4b/250x250-000000-80-0-0.jpg",
+    "apple_id": 1449456657,
+    "apple_url": "https://music.apple.com/us/album/wenn-du-gehst-feat-blue-may-rose/1449456120?i=1449456657&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e4/34/e6/e434e62e-1228-fd63-c77b-01916bf95894/cover.jpg/300x300bb.jpg",
+    "dailymotion_id": "x88pw8k",
+    "dailymotion_url": "https://www.dailymotion.com/video/x88pw8k"
+  },
+  "code kunst  jung kook|love is blind": {
+    "artist": "CODE KUNST & Jung Kook",
+    "title": "Love is Blind",
+    "cached_at": "2026-12-08",
+    "youtube_id": "Bt9Gn349xYo",
+    "youtube_url": "https://www.youtube.com/watch?v=Bt9Gn349xYo",
+    "deezer_id": 4449603761,
+    "deezer_url": "https://www.deezer.com/track/4449603761",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/a801d12c143e20df9bb9bcd24d662807/250x250-000000-80-0-0.jpg",
+    "apple_id": 6841269754,
+    "apple_url": "https://music.apple.com/us/album/love-is-blind/6841269747?i=6841269754&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/300x300bb.jpg",
+    "dailymotion_id": "x8fbc28",
+    "dailymotion_url": "https://www.dailymotion.com/video/x8fbc28"
+  },
+  "pentatonix|hallelujah": {
+    "artist": "Pentatonix",
+    "title": "Hallelujah",
+    "cached_at": "2026-12-08",
+    "youtube_id": "LRP8d7hhpoQ",
+    "youtube_url": "https://www.youtube.com/watch?v=LRP8d7hhpoQ",
+    "deezer_id": 417766122,
+    "deezer_url": "https://www.deezer.com/track/417766122",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg",
+    "apple_id": 1296455325,
+    "apple_url": "https://music.apple.com/us/album/hallelujah/1296454740?i=1296455325&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/20/9c/87/209c87ba-7992-8062-0576-758c8550564a/886446670744.jpg/300x300bb.jpg",
+    "dailymotion_id": "x6jj2o1",
+    "dailymotion_url": "https://www.dailymotion.com/video/x6jj2o1"
+  },
+  "nina chuba|wildberry lillet": {
+    "artist": "Nina Chuba",
+    "title": "Wildberry Lillet",
+    "cached_at": "2026-12-08",
+    "youtube_id": "YScncKo0yRY",
+    "youtube_url": "https://www.youtube.com/watch?v=YScncKo0yRY",
+    "deezer_id": 1841649517,
+    "deezer_url": "https://www.deezer.com/track/1841649517",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/934611d38d7eccbff8484c7195bbaae2/250x250-000000-80-0-0.jpg",
+    "apple_id": 1636729980,
+    "apple_url": "https://music.apple.com/us/album/wildberry-lillet/1636729970?i=1636729980&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d4/b8/d0/d4b8d06f-ee91-74de-09fc-e1292a160f85/196589308535.jpg/300x300bb.jpg",
+    "dailymotion_id": "x8dmekf",
+    "dailymotion_url": "https://www.dailymotion.com/video/x8dmekf"
+  },
+  "sienna spiro|the end of the world": {
+    "artist": "SIENNA SPIRO",
+    "title": "The End Of The World (From âAvengers: Doomsdayâ)",
+    "cached_at": "2026-12-08",
+    "youtube_id": "IZSZG9xw_cM",
+    "youtube_url": "https://www.youtube.com/watch?v=IZSZG9xw_cM",
+    "deezer_id": 4442368191,
+    "deezer_url": "https://www.deezer.com/track/4442368191",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/cd40c01126ad9aafe7611ed723276410/250x250-000000-80-0-0.jpg",
+    "apple_id": 6838484084,
+    "apple_url": "https://music.apple.com/us/album/the-end-of-the-world-from-avengers-doomsday/6838484083?i=6838484084&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/03/d1/7203d10d-8688-fa29-2b5b-7eab7b028f47/26UM1IM47481.rgb.jpg/300x300bb.jpg",
+    "dailymotion_id": "xc2idki",
+    "dailymotion_url": "https://www.dailymotion.com/video/xc2idki"
+  },
+  "lana del rey|calico christmas": {
+    "artist": "Lana Del Rey",
+    "title": "Calico Christmas",
+    "cached_at": "2026-12-08",
+    "youtube_id": "C7ivBVH69GA",
+    "youtube_url": "https://www.youtube.com/watch?v=C7ivBVH69GA",
+    "deezer_id": 4452299201,
+    "deezer_url": "https://www.deezer.com/track/4452299201",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/ba5dccd89bc694f1b5963d387618e0ab/250x250-000000-80-0-0.jpg",
+    "apple_id": 6841800557,
+    "apple_url": "https://music.apple.com/us/album/calico-christmas/6841800553?i=6841800557&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/47/20/91472036-e6b2-eca3-d14d-3b7e9144e4e8/26UM1IM53521.rgb.jpg/300x300bb.jpg",
+    "dailymotion_id": "x7p9ryq",
+    "dailymotion_url": "https://www.dailymotion.com/video/x7p9ryq"
+  },
+  "the unhinged lasses|im my own kind of beautiful": {
+    "artist": "The Unhinged Lasses",
+    "title": "I'm My Own Kind of Beautiful",
+    "cached_at": "2026-12-08",
+    "youtube_id": "Mz5i0jxFaOM",
+    "youtube_url": "https://www.youtube.com/watch?v=Mz5i0jxFaOM",
+    "deezer_id": 4434324471,
+    "deezer_url": "https://www.deezer.com/track/4434324471",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/b478cc7ed160232c23c013728df49739/250x250-000000-80-0-0.jpg"
+  },
+  "oberaargauer brass band manfred obrecht  regula mã¼ller|concierto de aranjuez": {
+    "artist": "Oberaargauer Brass Band, Manfred Obrecht & Regula MÃ¼ller",
+    "title": "Concierto de Aranjuez",
+    "cached_at": "2026-12-08",
+    "youtube_id": "8McjQXnVfT4",
+    "youtube_url": "https://www.youtube.com/watch?v=8McjQXnVfT4"
+  },
+  "10cc|im not in love": {
+    "artist": "10cc",
+    "title": "I'm Not In Love",
+    "cached_at": "2026-12-08",
+    "youtube_id": "STugQ0X1NoI",
+    "youtube_url": "https://www.youtube.com/watch?v=STugQ0X1NoI"
+  },
+  "till lindemann|ohne sex": {
+    "artist": "Till Lindemann",
+    "title": "Ohne Sex",
+    "cached_at": "2026-12-08"
+  },
+  "helene fischer|verliebt verletzt": {
+    "artist": "Helene Fischer",
+    "title": "VERLIEBT VERLETZT",
+    "cached_at": "2026-12-08"
+  },
+  "die drei|inhaltsangabe und das weiãe auge": {
+    "artist": "Die drei ???",
+    "title": "Inhaltsangabe: und das weiÃe Auge (Folge 242)",
+    "cached_at": "2026-12-08"
+  },
+  "marten|bis ans end oller tage": {
+    "artist": "Marten",
+    "title": "Bis ans End oller Tage",
+    "cached_at": "2026-12-08"
+  },
+  "martin romualdez|incompetence": {
+    "artist": "Martin Romualdez",
+    "title": "Incompetence",
+    "cached_at": "2026-12-08"
+  },
+  "mariah carey|christmas": {
+    "artist": "Mariah Carey",
+    "title": "Christmas (Baby Please Come Home)",
+    "cached_at": "2026-12-08"
+  },
+  "forest blakk|if you love her": {
+    "artist": "Forest Blakk",
+    "title": "If You Love Her",
+    "cached_at": "2026-12-08"
+  },
+  "the unhinged lasses|the answers fucking no": {
+    "artist": "The Unhinged Lasses",
+    "title": "The Answer's Fucking No",
+    "cached_at": "2026-12-08"
+  },
+  "queen|thank god its christmas": {
+    "artist": "Queen",
+    "title": "Thank God It's Christmas",
+    "cached_at": "2026-12-08"
+  },
+  "zartmann|tau mich auf": {
+    "artist": "Zartmann",
+    "title": "tau mich auf",
+    "cached_at": "2026-12-08"
+  },
+  "kruder  dorfmeister  valerie etienne|play with me starring valerie etienne": {
+    "artist": "Kruder & Dorfmeister & Valerie Etienne",
+    "title": "Play With Me starring Valerie Etienne",
+    "cached_at": "2026-12-08"
+  },
+  "golden vibes|acid minimal techno vol 45": {
+    "artist": "Golden Vibes",
+    "title": "Acid Minimal Techno Vol 45",
+    "cached_at": "2026-12-08"
+  },
+  "u2|christmas": {
+    "artist": "U2",
+    "title": "Christmas (Baby Please Come Home)",
+    "cached_at": "2026-12-08"
+  },
+  "the choir of trinity college cambridge  steven grahl|carol of the bells": {
+    "artist": "The Choir of Trinity College Cambridge & Steven Grahl",
+    "title": "Carol Of The Bells",
+    "cached_at": "2026-12-08"
+  },
+  "gabrielle|silent night": {
+    "artist": "Gabrielle",
+    "title": "Silent Night",
+    "cached_at": "2026-12-08"
+  },
+  "marlo grosshardt|wo die elbe flieãt": {
+    "artist": "Marlo Grosshardt",
+    "title": "Wo die Elbe flieÃt",
+    "cached_at": "2026-12-08"
+  },
+  "bing crosby  the andrews sisters|mele kalikimaka": {
+    "artist": "Bing Crosby & The Andrews Sisters",
+    "title": "Mele Kalikimaka (Merry Christmas)",
+    "cached_at": "2026-12-08"
+  },
+  "usa for africa|we are the world": {
+    "artist": "U.S.A. for Africa",
+    "title": "We Are the World",
+    "cached_at": "2026-12-08"
+  },
+  "luciano pavarotti john alldis choir wandsworth school boys choir london philharmonic orchestra  zubin mehta|turandot nessun dorma": {
+    "artist": "Luciano Pavarotti, John Alldis Choir, Wandsworth School Boys' Choir, London Philharmonic Orchestra & Zubin Mehta",
+    "title": "Turandot: \"Nessun dorma!\"",
+    "cached_at": "2026-12-08"
+  },
+  "iuma|ich liebe das leben  live bei tv noir": {
+    "artist": "IUMA",
+    "title": "Ich liebe das Leben - Live bei TV Noir",
+    "cached_at": "2026-12-08"
+  },
+  "dean martin|rudolph the rednosed reindeer": {
+    "artist": "Dean Martin",
+    "title": "Rudolph the Red-Nosed Reindeer",
+    "cached_at": "2026-12-08"
+  },
+  "nina chuba|wenn das liebe ist": {
+    "artist": "Nina Chuba",
+    "title": "Wenn das Liebe ist",
+    "cached_at": "2026-12-08"
+  },
+  "abrijan|the one i choose": {
+    "artist": "AbriJan",
+    "title": "The One I Choose",
+    "cached_at": "2026-12-08"
+  },
+  "ray johns|i still got fire": {
+    "artist": "RAY JOHNS",
+    "title": "I Still Got Fire",
+    "cached_at": "2026-12-08"
+  },
+  "john williams|somewhere in my memory": {
+    "artist": "John Williams",
+    "title": "Somewhere in My Memory (Chorus & Orchestra Version)",
+    "cached_at": "2026-12-08"
+  },
+  "jamie dornan  emily blunt|wild mountain thyme": {
+    "artist": "Jamie Dornan & Emily Blunt",
+    "title": "Wild Mountain Thyme (Duet)",
+    "cached_at": "2026-12-08"
+  },
+  "the pointer sisters|jump": {
+    "artist": "The Pointer Sisters",
+    "title": "Jump (For My Love)",
+    "cached_at": "2026-12-08"
+  },
+  "bryan adams|christmas time": {
+    "artist": "Bryan Adams",
+    "title": "Christmas Time (Classic Version)",
+    "cached_at": "2026-12-08"
+  },
+  "hans zimmer|maestro": {
+    "artist": "Hans Zimmer",
+    "title": "Maestro",
+    "cached_at": "2026-12-08"
+  },
+  "john williams|o holy night": {
+    "artist": "John Williams",
+    "title": "O Holy Night",
+    "cached_at": "2026-12-08"
+  },
+  "devylmusic|krampus": {
+    "artist": "DevylMusic",
+    "title": "KRAMPUS",
+    "cached_at": "2026-12-08"
+  },
+  "purple disco machine|cosmic stardust disco": {
+    "artist": "Purple Disco Machine",
+    "title": "Cosmic Stardust Disco",
+    "cached_at": "2026-12-08"
+  },
+  "eros ramazzotti|piã¹ bella cosa": {
+    "artist": "Eros Ramazzotti",
+    "title": "PiÃ¹ Bella Cosa",
+    "cached_at": "2026-12-08"
+  },
+  "helene fischer|das bleibt": {
+    "artist": "Helene Fischer",
+    "title": "DAS BLEIBT",
+    "cached_at": "2026-12-08"
+  },
+  "helene fischer|ich liebe es": {
+    "artist": "Helene Fischer",
+    "title": "ICH LIEBE ES",
+    "cached_at": "2026-12-08"
+  },
+  "swing bãr|mach die musik ein bisschen lauter": {
+    "artist": "Swing BÃ¤r",
+    "title": "Mach die Musik Ein Bisschen Lauter",
+    "cached_at": "2026-12-08"
+  },
+  "bãhse onkelz|auf gute freunde": {
+    "artist": "BÃ¶hse Onkelz",
+    "title": "Auf gute Freunde",
+    "cached_at": "2026-12-08"
+  },
+  "umberto tozzi|gloria": {
+    "artist": "Umberto Tozzi",
+    "title": "Gloria",
+    "cached_at": "2026-12-08"
+  },
+  "john lennon the harlem community choir the plastic ono band  yoko ono|happy xmas  remastered": {
+    "artist": "John Lennon, The Harlem Community Choir, The Plastic Ono Band & Yoko Ono",
+    "title": "Happy Xmas (War Is Over) [Remastered]",
+    "cached_at": "2026-12-08"
+  },
+  "10cc|dreadlock holiday": {
+    "artist": "10cc",
+    "title": "Dreadlock Holiday",
+    "cached_at": "2026-12-08"
+  },
+  "chris de burgh|a spaceman came travelling 2010": {
+    "artist": "Chris de Burgh",
+    "title": "A Spaceman Came Travelling 2010",
+    "cached_at": "2026-12-08"
+  },
+  "jaxson blue|let em talk": {
+    "artist": "Jaxson Blue",
+    "title": "Let 'Em Talk",
+    "cached_at": "2026-12-08"
+  },
+  "felipe  rodrigo|eu me rendo": {
+    "artist": "Felipe & Rodrigo",
+    "title": "Eu Me Rendo (Ao Vivo)",
+    "cached_at": "2026-12-08",
+    "youtube_id": "izDBFPw7JHg",
+    "youtube_url": "https://www.youtube.com/watch?v=izDBFPw7JHg",
+    "deezer_id": 4353584322,
+    "deezer_url": "https://www.deezer.com/track/4353584322",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/d92a947ad4e9a8e5576ecda91325c944/250x250-000000-80-0-0.jpg",
+    "apple_id": 6823799189,
+    "apple_url": "https://music.apple.com/us/album/eu-me-rendo-ao-vivo/6823799186?i=6823799189&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/05/5c/f0055c6d-16b0-f331-058e-703fd7b52590/1200220331840.jpg/300x300bb.jpg",
+    "dailymotion_id": "x6gxvy1",
+    "dailymotion_url": "https://www.dailymotion.com/video/x6gxvy1"
+  },
+  "felipe  rodrigo|fala pra sua saudade": {
+    "artist": "Felipe & Rodrigo",
+    "title": "Fala Pra Sua Saudade (Ao Vivo)",
+    "cached_at": "2026-12-08",
+    "youtube_id": "gTWAJRwfb6M",
+    "youtube_url": "https://www.youtube.com/watch?v=gTWAJRwfb6M",
+    "deezer_id": 4353584352,
+    "deezer_url": "https://www.deezer.com/track/4353584352",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/d92a947ad4e9a8e5576ecda91325c944/250x250-000000-80-0-0.jpg",
+    "apple_id": 6823799346,
+    "apple_url": "https://music.apple.com/us/album/fala-pra-sua-saudade-ao-vivo/6823799186?i=6823799346&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/05/5c/f0055c6d-16b0-f331-058e-703fd7b52590/1200220331840.jpg/300x300bb.jpg",
+    "dailymotion_id": "x5erurh",
+    "dailymotion_url": "https://www.dailymotion.com/video/x5erurh"
+  },
+  "mc vn cria mc bf dj oreia 074|ritmo fantasy": {
+    "artist": "Mc Vn Cria, Mc Bf, Dj Oreia 074",
+    "title": "Ritmo Fantasy",
+    "cached_at": "2026-12-08",
+    "youtube_id": "9PF57VsIXZ4",
+    "youtube_url": "https://www.youtube.com/watch?v=9PF57VsIXZ4",
+    "deezer_id": 4126729541,
+    "deezer_url": "https://www.deezer.com/track/4126729541",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/d84743de8e25366369301aaf8d48665c/250x250-000000-80-0-0.jpg",
+    "apple_id": 6801425847,
+    "apple_url": "https://music.apple.com/us/album/ritmo-fantasy/6801425846?i=6801425847&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/eb/86/abeb8620-f568-6ec0-a860-57f350fd94dd/artwork.jpg/300x300bb.jpg",
+    "dailymotion_id": "x7xcba4",
+    "dailymotion_url": "https://www.dailymotion.com/video/x7xcba4"
+  },
+  "countrybeat mariana fagundes|pegada bruta": {
+    "artist": "CountryBeat, Mariana Fagundes",
+    "title": "Pegada Bruta",
+    "cached_at": "2026-12-08",
+    "youtube_id": "9sq_PuUWc1k",
+    "youtube_url": "https://www.youtube.com/watch?v=9sq_PuUWc1k",
+    "deezer_id": 4297867872,
+    "deezer_url": "https://www.deezer.com/track/4297867872",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/4ed29242e80e4720ff01da947590f8be/250x250-000000-80-0-0.jpg",
+    "apple_id": 6813513498,
+    "apple_url": "https://music.apple.com/us/album/pegada-bruta/6813513197?i=6813513498&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/d2/87/b0d2877a-89fa-f2c1-3a26-493433edc54c/8721554953353.png/300x300bb.jpg",
+    "dailymotion_id": "xar21dm",
+    "dailymotion_url": "https://www.dailymotion.com/video/xar21dm"
+  },
+  "mc gp mc meno k aaron modesto mc ryan sp|nada pra fazer": {
+    "artist": "Mc Gp, Mc Meno K, Aaron Modesto, Mc Ryan Sp",
+    "title": "Nada Pra Fazer (Feat. Mc Dena, Brenninho Vj, Mc Jvila, Mc Negão Original, Vulgo Fk, Mc Ig, Dj Glenner, Dj Daltin No Beat, DJ Menor Pr)",
+    "cached_at": "2026-12-08",
+    "youtube_id": "4FmNwvjmc-o",
+    "youtube_url": "https://www.youtube.com/watch?v=4FmNwvjmc-o",
+    "deezer_id": 4229865892,
+    "deezer_url": "https://www.deezer.com/track/4229865892",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/f7940309770f61ce88cb84bc46f1b6fa/250x250-000000-80-0-0.jpg",
+    "apple_id": 6802495727,
+    "apple_url": "https://music.apple.com/us/album/nada-pra-fazer-casa-das-p-feat-aaron-modesto-brenninho/6802495726?i=6802495727&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/c7/df/cfc7df80-cd15-5755-1d26-b23cbd73eeae/1200214882686.jpg/300x300bb.jpg",
+    "dailymotion_id": "xrfgc8",
+    "dailymotion_url": "https://www.dailymotion.com/video/xrfgc8"
+  },
+  "felipe  rodrigo|gosta de rua": {
+    "artist": "Felipe & Rodrigo",
+    "title": "Gosta De Rua (Ao Vivo)",
+    "cached_at": "2026-12-08",
+    "youtube_id": "ZsN_0_6yEXk",
+    "youtube_url": "https://www.youtube.com/watch?v=ZsN_0_6yEXk",
+    "deezer_id": 3774088012,
+    "deezer_url": "https://www.deezer.com/track/3774088012",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/a00529283fa9c6d24fe8038e963d6f53/250x250-000000-80-0-0.jpg",
+    "apple_id": 1869066434,
+    "apple_url": "https://music.apple.com/us/album/gosta-de-rua-ao-vivo/1869066432?i=1869066434&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/60/98/89609886-4cd7-9c03-0f3e-41df28924f9e/00602465587210_Cover.jpg/300x300bb.jpg",
+    "dailymotion_id": "x83btm5",
+    "dailymotion_url": "https://www.dailymotion.com/video/x83btm5"
+  },
+  "jorge  mateus|primavera": {
+    "artist": "Jorge & Mateus",
+    "title": "Primavera",
+    "cached_at": "2026-12-08",
+    "youtube_id": "A5vdK_kbjCU",
+    "youtube_url": "https://www.youtube.com/watch?v=A5vdK_kbjCU",
+    "deezer_id": 4339268202,
+    "deezer_url": "https://www.deezer.com/track/4339268202",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/c900a2f47f0a8b6c9e0492a6e7f56009/250x250-000000-80-0-0.jpg",
+    "apple_id": 6821138704,
+    "apple_url": "https://music.apple.com/us/album/primavera/6821138420?i=6821138704&uo=4",
+    "apple_artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/98/a0/1b98a0f2-a9b9-c591-6ea1-acb26bd80f62/196874875773.jpg/300x300bb.jpg",
+    "dailymotion_id": "x80zu0k",
+    "dailymotion_url": "https://www.dailymotion.com/video/x80zu0k"
+  },
+  "lisa|christmas came early": {
+    "artist": "LISA",
+    "title": "Christmas Came Early",
+    "cached_at": "2026-12-08",
+    "youtube_id": "DJ4v8fUcTvA",
+    "youtube_url": "https://www.youtube.com/watch?v=DJ4v8fUcTvA",
+    "deezer_id": 4451250421,
+    "deezer_url": "https://www.deezer.com/track/4451250421",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/17d24ca91f27c77b6b18c5e2d69dd0ef/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x7pk0oc",
+    "dailymotion_url": "https://www.dailymotion.com/video/x7pk0oc"
+  },
+  "shin|開始到最後": {
+    "artist": "Shin",
+    "title": "開始到最後",
+    "cached_at": "2026-12-08",
+    "youtube_id": "ZGB_lJav4co",
+    "youtube_url": "https://www.youtube.com/watch?v=ZGB_lJav4co",
+    "deezer_id": 4436973111,
+    "deezer_url": "https://www.deezer.com/track/4436973111",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/d80e2787e6aa33192d937fcca979a49c/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x2n81n",
+    "dailymotion_url": "https://www.dailymotion.com/video/x2n81n"
+  },
+  "lisa|gurenge": {
+    "artist": "LiSA",
+    "title": "Gurenge",
+    "cached_at": "2026-12-08",
+    "youtube_id": "EZ4yTJuUmZE",
+    "youtube_url": "https://www.youtube.com/watch?v=EZ4yTJuUmZE",
+    "deezer_id": 1093334492,
+    "deezer_url": "https://www.deezer.com/track/1093334492",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/1f52bcd67ac5393123b3a272ceec5a5c/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x8eqqj0",
+    "dailymotion_url": "https://www.dailymotion.com/video/x8eqqj0"
+  },
+  "alan walker|the spectre": {
+    "artist": "Alan Walker",
+    "title": "The Spectre",
+    "cached_at": "2026-12-08",
+    "youtube_id": "lf7TVbYwJ7s",
+    "youtube_url": "https://www.youtube.com/watch?v=lf7TVbYwJ7s",
+    "deezer_id": 401358872,
+    "deezer_url": "https://www.deezer.com/track/401358872",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/35592b9e5e8d281e958381beaa932bf4/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x6i6cqq",
+    "dailymotion_url": "https://www.dailymotion.com/video/x6i6cqq"
+  },
+  "ariana grande|we cant be friends": {
+    "artist": "Ariana Grande",
+    "title": "we can't be friends (wait for your love)",
+    "cached_at": "2026-12-08",
+    "youtube_id": "KNtJGQkC-WI",
+    "youtube_url": "https://www.youtube.com/watch?v=KNtJGQkC-WI",
+    "deezer_id": 2690050002,
+    "deezer_url": "https://www.deezer.com/track/2690050002",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/9349b2fcb4bd060060a33f054a619e83/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x8ulmls",
+    "dailymotion_url": "https://www.dailymotion.com/video/x8ulmls"
+  },
+  "richie jen ah niu  michael wong|浪花一朵朵": {
+    "artist": "Richie Jen, Ah Niu & Michael Wong",
+    "title": "浪花一朵朵",
+    "cached_at": "2026-12-08",
+    "youtube_id": "beWjTKhY_l8",
+    "youtube_url": "https://www.youtube.com/watch?v=beWjTKhY_l8",
+    "dailymotion_id": "x8f96zy",
+    "dailymotion_url": "https://www.dailymotion.com/video/x8f96zy"
+  },
+  "richie jen|我是一隻魚": {
+    "artist": "Richie Jen",
+    "title": "我是一隻魚",
+    "cached_at": "2026-12-08",
+    "youtube_id": "hQMRGsteyRc",
+    "youtube_url": "https://www.youtube.com/watch?v=hQMRGsteyRc",
+    "deezer_id": 80134020,
+    "deezer_url": "https://www.deezer.com/track/80134020",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/2b145ecbd62ece3243b069d98c44089c/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x4m1x1c",
+    "dailymotion_url": "https://www.dailymotion.com/video/x4m1x1c"
+  },
+  "john powell|test drive": {
+    "artist": "John Powell",
+    "title": "Test Drive",
+    "cached_at": "2026-12-08",
+    "youtube_id": "zTSXiF_cxG8",
+    "youtube_url": "https://www.youtube.com/watch?v=zTSXiF_cxG8",
+    "deezer_id": 119437636,
+    "deezer_url": "https://www.deezer.com/track/119437636",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/c2f5327b3f10d30c20f9c7313ca545ed/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x29ld9u",
+    "dailymotion_url": "https://www.dailymotion.com/video/x29ld9u"
+  },
+  "supergrass|alright": {
+    "artist": "Supergrass",
+    "title": "Alright",
+    "cached_at": "2026-12-08",
+    "youtube_id": "qUE4oDunYkc",
+    "youtube_url": "https://www.youtube.com/watch?v=qUE4oDunYkc",
+    "deezer_id": 3786223702,
+    "deezer_url": "https://www.deezer.com/track/3786223702",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/889f3368f715cd965652a3de7e9441ce/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x9zl3gi",
+    "dailymotion_url": "https://www.dailymotion.com/video/x9zl3gi"
+  },
+  "the pretenders|brass in pocket": {
+    "artist": "The Pretenders",
+    "title": "Brass In Pocket",
+    "cached_at": "2026-12-08",
+    "youtube_id": "0H6re3PCP3E",
+    "youtube_url": "https://www.youtube.com/watch?v=0H6re3PCP3E",
+    "deezer_id": 661218,
+    "deezer_url": "https://www.deezer.com/track/661218",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/9a8d4fca05b3707b7c9ceb6707a8ed9e/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x1bp89u",
+    "dailymotion_url": "https://www.dailymotion.com/video/x1bp89u"
+  },
+  "holly valance|kiss kiss": {
+    "artist": "Holly Valance",
+    "title": "Kiss Kiss",
+    "cached_at": "2026-12-08",
+    "youtube_id": "o3wS2tdlZtE",
+    "youtube_url": "https://www.youtube.com/watch?v=o3wS2tdlZtE",
+    "deezer_id": 436140462,
+    "deezer_url": "https://www.deezer.com/track/436140462",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/0d9b738723a46022d23a2d706391ab62/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "xx2c6",
+    "dailymotion_url": "https://www.dailymotion.com/video/xx2c6"
+  },
+  "sammi cheng|回來我身邊": {
+    "artist": "Sammi Cheng",
+    "title": "回來我身邊 (管弦樂版)",
+    "cached_at": "2026-12-08",
+    "youtube_id": "4q1ClIIbLl4",
+    "youtube_url": "https://www.youtube.com/watch?v=4q1ClIIbLl4",
+    "deezer_id": 782666,
+    "deezer_url": "https://www.deezer.com/track/782666",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/8d72681486a041ae9756a218cb3a2ebb/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x58es0h",
+    "dailymotion_url": "https://www.dailymotion.com/video/x58es0h"
+  },
+  "glee cast|santa claus is coming to town": {
+    "artist": "Glee Cast",
+    "title": "Santa Claus Is Coming to Town",
+    "cached_at": "2026-12-08",
+    "youtube_id": "ZMtZLMmYByo",
+    "youtube_url": "https://www.youtube.com/watch?v=ZMtZLMmYByo",
+    "deezer_id": 14348187,
+    "deezer_url": "https://www.deezer.com/track/14348187",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/a522f1190a173647c80ed2c8c7c19c5e/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x3tfwi",
+    "dailymotion_url": "https://www.dailymotion.com/video/x3tfwi"
+  },
+  "shawn mendes  tainy|summer of love": {
+    "artist": "Shawn Mendes & Tainy",
+    "title": "Summer Of Love",
+    "cached_at": "2026-12-08",
+    "youtube_id": "v9lZ2MEx8oU",
+    "youtube_url": "https://www.youtube.com/watch?v=v9lZ2MEx8oU",
+    "deezer_id": 1470349542,
+    "deezer_url": "https://www.deezer.com/track/1470349542",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/064600c898c03d52835315f7984e0a0d/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x975mes",
+    "dailymotion_url": "https://www.dailymotion.com/video/x975mes"
+  },
+  "tomorrow x together|storm is": {
+    "artist": "TOMORROW X TOGETHER",
+    "title": "Storm is...",
+    "cached_at": "2026-12-08",
+    "youtube_id": "gledHxEf--E",
+    "youtube_url": "https://www.youtube.com/watch?v=gledHxEf--E",
+    "deezer_id": 4414104821,
+    "deezer_url": "https://www.deezer.com/track/4414104821",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/bc3c5428f51d4c57caa6e0e2071388e8/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x7w94i1",
+    "dailymotion_url": "https://www.dailymotion.com/video/x7w94i1"
+  },
+  "angelina jordan|white christmas": {
+    "artist": "Angelina Jordan",
+    "title": "White Christmas",
+    "cached_at": "2026-12-08",
+    "youtube_id": "UrRUbiX2dkk",
+    "youtube_url": "https://www.youtube.com/watch?v=UrRUbiX2dkk",
+    "dailymotion_id": "x3et5kf",
+    "dailymotion_url": "https://www.dailymotion.com/video/x3et5kf"
+  },
+  "javed ali  shreya ghoshal|ishaqzaade": {
+    "artist": "Javed Ali & Shreya Ghoshal",
+    "title": "Ishaqzaade",
+    "cached_at": "2026-12-08",
+    "youtube_id": "Lf1M-XJpUpQ",
+    "youtube_url": "https://www.youtube.com/watch?v=Lf1M-XJpUpQ",
+    "deezer_id": 1203800272,
+    "deezer_url": "https://www.deezer.com/track/1203800272",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/9a8557f4b6502c375ad4c835630e28a1/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x28h8ro",
+    "dailymotion_url": "https://www.dailymotion.com/video/x28h8ro"
+  },
+  "yuki kajiura|ring your song": {
+    "artist": "Yuki Kajiura",
+    "title": "Ring Your Song (feat. Eri Ito)",
+    "cached_at": "2026-12-08",
+    "youtube_id": "kTyY3HD3QZE",
+    "youtube_url": "https://www.youtube.com/watch?v=kTyY3HD3QZE",
+    "deezer_id": 2114772057,
+    "deezer_url": "https://www.deezer.com/track/2114772057",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/dd9817102efb3be905e98c60709d3858/250x250-000000-80-0-0.jpg",
+    "dailymotion_id": "x80ozif",
+    "dailymotion_url": "https://www.dailymotion.com/video/x80ozif"
+  },
+  "marf yau|海": {
+    "artist": "Marf Yau",
+    "title": "海",
+    "cached_at": "2026-12-08",
+    "youtube_id": "aQvbixeZCR8",
+    "youtube_url": "https://www.youtube.com/watch?v=aQvbixeZCR8",
+    "deezer_id": 4315317,
+    "deezer_url": "https://www.deezer.com/track/4315317",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/f7a0a1ca91431861989efe5a22aad557/250x250-000000-80-0-0.jpg"
+  },
+  "hoyomix|o strings my strings": {
+    "artist": "HOYO-MiX",
+    "title": "O Strings, My Strings",
+    "cached_at": "2026-12-08",
+    "youtube_id": "TVEro-Ch9IY",
+    "youtube_url": "https://www.youtube.com/watch?v=TVEro-Ch9IY",
+    "deezer_id": 4287236432,
+    "deezer_url": "https://www.deezer.com/track/4287236432",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/86d2981515cdb6d6d0a758e08cf7a344/250x250-000000-80-0-0.jpg"
+  },
+  "ali farka touré  toumani diabate|ai ga bani": {
+    "artist": "Ali Farka Touré & Toumani Diabate",
+    "title": "Ai Ga Bani",
+    "cached_at": "2026-12-08",
+    "deezer_id": 70274485,
+    "deezer_url": "https://www.deezer.com/track/70274485",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/853876dbfc924f418bb3c7d71e54aa4d/250x250-000000-80-0-0.jpg"
+  },
+  "steve chou|duo ai wo yi miao zhong": {
+    "artist": "Steve Chou",
+    "title": "Duo Ai Wo Yi Miao Zhong",
+    "cached_at": "2026-12-08",
+    "deezer_id": 2561199232,
+    "deezer_url": "https://www.deezer.com/track/2561199232",
+    "artwork": "https://cdn-images.dzcdn.net/images/cover/6087616338f920e19b3fc899c15793c8/250x250-000000-80-0-0.jpg"
+  },
+  "yuki kajiura|fireseeker": {
+    "artist": "Yuki Kajiura",
+    "title": "Fireseeker",
+    "cached_at": "2026-12-08"
+  },
+  "hoyomix|i loved you  orchestral version": {
+    "artist": "HOYO-MiX",
+    "title": "I Loved You - Orchestral Version",
+    "cached_at": "2026-12-08"
+  },
+  "steve chou|learn to love you": {
+    "artist": "Steve Chou",
+    "title": "Learn To Love You",
+    "cached_at": "2026-12-08"
+  },
+  "marf yau|心好細 3": {
+    "artist": "Marf Yau",
+    "title": "心好細 <3",
+    "cached_at": "2026-12-08"
+  },
+  "yuki kajiura|optimistic": {
+    "artist": "Yuki Kajiura",
+    "title": "Optimistic (feat. Eri Ito)",
+    "cached_at": "2026-12-08"
+  },
+  "yuki kajiura|requiem for the evil": {
+    "artist": "Yuki Kajiura",
+    "title": "Requiem For The Evil (feat. Eri Ito)",
+    "cached_at": "2026-12-08"
+  },
+  "yuki kajiura|my dear feather": {
+    "artist": "Yuki Kajiura",
+    "title": "My Dear Feather (feat. Eri Ito)",
+    "cached_at": "2026-12-08"
+  },
+  "yuki kajiura|once upon a time there was you and me": {
+    "artist": "Yuki Kajiura",
+    "title": "Once Upon A Time There Was You And Me (feat. Eri Ito)",
+    "cached_at": "2026-12-08"
+  },
+  "marf yau|last bite": {
+    "artist": "Marf Yau",
+    "title": "Last Bite",
+    "cached_at": "2026-12-08"
+  },
+  "cavarii canvas|什么都可以老心别跟着老": {
+    "artist": "Cavarii Canvas",
+    "title": "什么都可以老,心别跟着老",
+    "cached_at": "2026-12-08"
+  },
+  "hoyomix|to draw the moon from water": {
+    "artist": "HOYO-MiX",
+    "title": "To Draw the Moon From Water",
+    "cached_at": "2026-12-08"
+  },
+  "hoyomix|be not parted from your beloved": {
+    "artist": "HOYO-MiX",
+    "title": "Be Not Parted From Your Beloved",
+    "cached_at": "2026-12-08"
+  },
+  "seung|jumpin": {
+    "artist": "SEUNG",
+    "title": "JUMPIN (Hit The Dance Floor)",
+    "cached_at": "2026-12-08"
+  },
+  "eevįl|perfectly fine": {
+    "artist": "Eevįl",
+    "title": "Perfectly Fine",
+    "cached_at": "2026-12-08"
+  },
+  "justus rümenapp deutsches filmorchester babelsberg  christian köhler|still hope": {
+    "artist": "Justus Rümenapp, Deutsches Filmorchester Babelsberg & Christian Köhler",
+    "title": "Still Hope",
+    "cached_at": "2026-12-08"
+  },
+  "natasha bedingfield|say it again": {
+    "artist": "Natasha Bedingfield",
+    "title": "Say It Again",
+    "cached_at": "2026-12-08"
+  },
+  "seung|run": {
+    "artist": "SEUNG",
+    "title": "RUN",
+    "cached_at": "2026-12-08"
+  },
+  "小灿|乌鸦的世界天鹅都有罪": {
+    "artist": "小灿",
+    "title": "乌鸦的世界天鹅都有罪 (男版)",
+    "cached_at": "2026-12-08"
+  },
+  "叶筱萱|在乌鸦的世界天鹅也有罪": {
+    "artist": "叶筱萱",
+    "title": "在乌鸦的世界天鹅也有罪",
+    "cached_at": "2026-12-08"
+  },
+  "yuki kajiura|run for your life": {
+    "artist": "Yuki Kajiura",
+    "title": "Run For Your Life",
+    "cached_at": "2026-12-08"
+  },
+  "yuki kajiura|longingly": {
+    "artist": "Yuki Kajiura",
+    "title": "Longingly",
+    "cached_at": "2026-12-08"
   }
 }
